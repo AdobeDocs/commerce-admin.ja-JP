@@ -4,7 +4,7 @@ description: Adobe Commerceのネイティブカタログエンリッチメン�
 role: Admin, User, Leader
 recommendations: noCatalog
 touch: true
-badgePaas: label="PaaSのみ" type="Informative" url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"
+badgePaas: label="PaaSのみ" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"
 autotag-review: '2026-06-23T17:36:07.142Z'
 TQID: 'https://experienceleague.adobe.com/cjHuva7PP7UzP-yVhe0rkDzHgAYjfSdYEx3g5gorxwk'
 product_v2:
@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 43d0b6e49ef882ec365442c8f4f720af0080feea
+source-git-commit: 9036174783322b99f30951561e34fb21e211e32e
 workflow-type: tm+mt
-source-wordcount: '3172'
+source-wordcount: '3151'
 ht-degree: 0%
 ---
 # カタログの強化
@@ -51,7 +51,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->カタログの強化は、舞台裏の[!DNL Commerce Catalog Agent]と[!DNL Adobe Brand Visibility]によって強化されています。 Commerce カタログワークフローの一部としてエンリッチメントを使用します。 承認済みの名前と説明の更新を適用するために、個別のAdobe Brand Visibility統合を管理することはありません。 Commerce以外の幅広いLLMの監視と最適化については、[[!DNL Adobe Brand Visibility] 製品ドキュメント &#x200B;](https://experienceleague.adobe.com/ja/docs/brand-visibility/using/home)を参照してください。
+>カタログの強化は、舞台裏の[!DNL Commerce Catalog Agent]と[!DNL Adobe Brand Visibility]によって強化されています。 Commerce カタログワークフローの一部としてエンリッチメントを使用します。 承認済みの名前と説明の更新を適用するために、個別のAdobe Brand Visibility統合を管理することはありません。 Commerce以外の幅広いLLMの監視と最適化については、[[!DNL Adobe Brand Visibility] 製品ドキュメント ](https://experienceleague.adobe.com/en/docs/brand-visibility/using/home)を参照してください。
 
 ## 仕組み {#how-it-works}
 
@@ -81,9 +81,9 @@ Commerceには商品名と長い説明が保存されているため、一度編
 カタログのエンリッチメントにアクセスできる場合は、次の前提条件が適用されます。
 
 - ストアフロントはLLM向けおよびエージェント型のボットでクロールできます。カタログに応じた提案を行うにはクロールで対応する必要があります。
-- 必要なCommerce サービスとカタログ接続が有効になり、正常に動作します。 詳細については、[&#x200B; カタログの強化を有効にする](#enable-catalog-enrichment)を参照してください。
+- 必要なCommerce サービスとカタログ接続が有効になり、正常に動作します。 詳細については、[ カタログの強化を有効にする](#enable-catalog-enrichment)を参照してください。
 - カタログエンリッチメントにアクセスするCommerce管理者ユーザーは、Adobe IMSを使用してログインします。 [IMS ログインと組織の要件](#ims-sign-in-requirements)を参照してください。
-- [Adobe Admin Console](https://helpx.adobe.com/jp/business/enterprise/plan-your-deployment/basic-concepts/admin-console.html)にアクセスできます。
+- [Adobe Admin Console](https://helpx.adobe.com/business/enterprise/plan-your-deployment/basic-concepts/admin-console.html)にアクセスできます。
 - 組織が基礎となるAI サービスに対して、生成AIに乗り換えたり、明示的にオプトアウトしたりしました。
 
 >[!NOTE]
@@ -118,13 +118,13 @@ Commerce インスタンスに関連付けられているAdobe IMS組織は、�
 
    `setup:upgrade`は拡張機能を有効にし、そのデータベース テーブルを作成し、管理者権限を付与します。 後でキャッシュをフラッシュして、権限を有効にします。 実稼動モードで、`bin/magento setup:di:compile`と`bin/magento setup:static-content:deploy`も実行します。
 
-1. カタログサービスをまだインストールしていない場合は、[実行してください](https://experienceleague.adobe.com/ja/docs/commerce/catalog-service/installation#install-the-catalog-service-extension)。
+1. カタログサービスをまだインストールしていない場合は、[実行してください](https://experienceleague.adobe.com/en/docs/commerce/catalog-service/installation#install-the-catalog-service-extension)。
 
    **[!UICONTROL Catalog enrichment]**&#x200B;は、お使いのCommerce インスタンスで利用できるようになりました。
 
 >[!IMPORTANT]
 >
->カタログエンリッチメント 2.1.2以降では、PHP 8.3以降でAdobe Commerce 2.4.7以降が必要です。[!DNL Adobe Brand Visibility]拡張機能（`magento/llm-optimizer`）と一緒にインストールすることはできません。 インストールされている場合は、アップグレードする前に削除してください。 リリースノートの[以前のバージョンからのアップグレード &#x200B;](#upgrade-from-earlier-versions)を参照してください。
+>カタログエンリッチメント 2.1.2以降では、PHP 8.3以降でAdobe Commerce 2.4.7以降が必要です。[!DNL Adobe Brand Visibility]拡張機能（`magento/llm-optimizer`）と一緒にインストールすることはできません。 インストールされている場合は、アップグレードする前に削除してください。 リリースノートの[以前のバージョンからのアップグレード ](#upgrade-from-earlier-versions)を参照してください。
 
 ### カタログの強化にアクセス
 
@@ -132,11 +132,7 @@ Commerce インスタンスに関連付けられているAdobe IMS組織は、�
 
 >[!NOTE]
 >
->**[!UICONTROL AI Product Discovery]** メニューには&#x200B;**[!UICONTROL Product Details Page Enrichment (Beta)]**&#x200B;も表示されます。 製品の詳細ページエンリッチメントはベータ版で、まだ一般公開されていません。
-
->[!NOTE]
->
->**[!UICONTROL AI Product Discovery]** メニューには&#x200B;**[!UICONTROL Product Details Page Enrichment (Beta)]**&#x200B;も表示されます。 製品の詳細ページエンリッチメントはベータ版で、まだ一般公開されていません。
+>**[!UICONTROL AI Product Discovery]** メニューには&#x200B;**[!UICONTROL Product Details Page Enrichment]**&#x200B;も表示され、製品詳細ページのエンリッチメントの提案を確認できます。
 
 ### カタログエンリッチメントの設定 {#configure-catalog-enrichment}
 
@@ -326,7 +322,7 @@ Furniture retailerでは、モジュール式のセクショナルソファが�
 
 *2026年10月22日*
 
-[!BADGE &#x200B; サポートされている]{type=Informative tooltip="サポート対象"} Adobe Commerce 2.4.9、2.4.8、2.4.7 （PHP 8.3から8.5まで）。
+[!BADGE  サポートされている]{type=Informative tooltip="サポート対象"} Adobe Commerce 2.4.9、2.4.8、2.4.7 （PHP 8.3から8.5まで）。
 
 バージョン 2.1.2では、カタログのエンリッチメントが自己完結型の拡張機能になります。 これで、別の[!DNL Adobe Brand Visibility]拡張機能（`magento/llm-optimizer`）によって以前に提供されたすべてのものが含まれるようになりました。承認済みの提案をカタログに適用し、それらをロールバックし、独自の編集を上書きから保護します。
 
