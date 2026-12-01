@@ -3,8 +3,7 @@ user-guide-title: AI製品ディスカバリーガイド
 user-guide-description: カタログの強化とPDPの強化が、買い物客に焦点を当てたコピーと構造化された商品データを通じて、AIが支援する商品発見をどのように改善するかをご確認ください。
 breadcrumb-title: AIによる商品の発見
 role: Admin, User, Leader
-hide: true
-source-git-commit: cca999f7d8ca57f1c391f4abc7b332cf27418292
+source-git-commit: d7f76f5d76e234a94fa356b7d3488e29040bd12f
 workflow-type: tm+mt
 source-wordcount: '57'
 ht-degree: 5%
