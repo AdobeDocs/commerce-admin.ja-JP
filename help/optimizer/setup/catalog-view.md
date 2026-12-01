@@ -1,6 +1,6 @@
 ---
 title: カタログビュー
-description: カタログビューの概要と、ビジネス構造、ポリシー、価格設定によって商品カタログを整理するための作成方法について説明します。
+description: カタログビューの概要と、B2CおよびB2B プロジェクト向けにカタログビューを作成する方法を説明します。ビジネス構造、ポリシー、価格設定ごとに商品カタログを整理できます。
 role: Admin, Developer
 recommendations: noCatalog
 badgeSaas: label="SaaSのみ" type="Positive" url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="CCDMのみでプロビジョニングされたAdobe Commerce as a Cloud Service インスタンス（Adobeで管理されるSaaS インフラストラクチャ）に適用されます。"
@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8fbcfcdeb13c452a45e872d939e129703ac5abab
+source-git-commit: e0d8136c987c9896a5474ed390b54917023f21b7
 workflow-type: tm+mt
-source-wordcount: '997'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -72,9 +72,9 @@ B2C実装でカタログビューを手動で設定する必要がある場合�
 1. 関連する価格表をカタログ ビューに関連付けるには、[価格表の可用性の設定](pricebooks.md)を行います。
 1. カタログビューを作成します。
 
-## B2B カタログビュー
+## B2B シャードカタログのカタログビューの管理
 
-B2B実装の場合、ネイティブ同期により、Commerce FoundationのB2B設定からカタログビュー、ポリシー、価格表が生成されます。 CCDMで重複した構造を手作業で作成するのではなく、Commerce Foundationで基盤となるB2B カタログと企業の関係を管理できます。
+B2B導入の場合、ネイティブ同期により、B2B企業からカタログビュー、ポリシー、価格表が生成され、Commerce Foundationでカタログ構成が共有されます。 CCDMで重複した構造を手作業で作成するのではなく、Commerce Foundationで基盤となるB2B カタログと企業の関係を管理できます。
 
 セットアップ手順については、[共有カタログの作成](../../b2b/catalog-shared-create.md)および[共有カタログへの会社の割り当て](../../b2b/catalog-shared-assign-companies.md)を参照してください。
 

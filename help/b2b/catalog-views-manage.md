@@ -3,6 +3,7 @@ title: カタログビュー設定の管理
 description: B2B共有カタログ用に作成されたAdobe Commerce Optimizer カタログビューを確認し、それらを保護する制限付きアクセスキーを割り当てる方法について説明します。
 feature: B2B, Companies, Catalog Management
 last-update: 2026-11-11
+badgePaas: label="PaaSのみ" type="Informative" url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -33,16 +34,16 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: eb34ebcf7dbe70738bad8105abfc4c48d9c9a143
+source-git-commit: 27ba9a011998695727d341a7a85faba8218c49b6
 workflow-type: tm+mt
-source-wordcount: '412'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 # カタログビュー設定の管理
 
 >[!NOTE]
 >
->このトピックでは、Adobe Commerce Optimizer Connector for B2Bを使用したCommerce デプロイメントのカタログビューの実装について説明します。 マーチャンダイジングサービスおよびコンポーザブルカタログデータモデル（CCDM）でAdobe Commerce as a Cloud Serviceを使用している場合は、「_マーチャンダイジングサービスとCCDM ガイド_」の「[&#x200B; カタログビュー](../optimizer/setup/catalog-view.md)」の設定を参照してください。
+>このトピックでは、Adobe Commerce Optimizer Connector for B2Bを使用したCommerce デプロイメントのカタログビューの実装について説明します。 マーチャンダイジングサービスおよびコンポーザブルカタログデータモデル（CCDM）でAdobe Commerce as a Cloud Serviceを使用している場合は、「[CCDMを使用したマーチャンダイジングサービス ガイド _」の「_ B2B共有カタログのカタログビューの管理](../optimizer/setup/catalog-view.md#b2b-catalog-views)」を参照してください。
 
 [!DNL Adobe Commerce Optimizer Connector for B2B]拡張機能がインストールされている場合、カタログビューページには、カスタム共有カタログ用に作成された[!DNL Adobe Commerce Optimizer] [&#x200B; カタログビューの予測](https://experienceleague-review.adobe.com/en/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection){target="_blank"}が一覧表示されます。  _投影_&#x200B;は、コネクタが共有カタログデータを[!DNL Adobe Commerce Optimizer]に同期したときに作成されたカタログビューです。 コネクターは、共有カタログ内の各ストアビューに対して個別の投影を作成するので、共有カタログには複数のカタログビューを含めることができます。 ストアフロント体験では、これらのカタログビューには、関連する共有カタログに割り当てられた企業のみがアクセスできます。
 
