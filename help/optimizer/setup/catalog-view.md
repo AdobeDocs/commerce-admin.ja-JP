@@ -1,9 +1,9 @@
 ---
 title: カタログビュー
-description: カタログビューの概要と、ビジネス構造、ポリシー、価格設定によって商品カタログを整理するための作成方法について説明します。
+description: カタログビューの概要と、B2CおよびB2B プロジェクト向けにカタログビューを作成する方法を説明します。ビジネス構造、ポリシー、価格設定ごとに商品カタログを整理できます。
 role: Admin, Developer
 recommendations: noCatalog
-badgeSaas: label="SaaSのみ" type="Positive" url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="CCDMのみでプロビジョニングされたAdobe Commerce as a Cloud Service インスタンス（Adobeで管理されるSaaS インフラストラクチャ）に適用されます。"
+badgeSaas: label="SaaSのみ" type="Positive" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="CCDMのみでプロビジョニングされたAdobe Commerce as a Cloud Service インスタンス（Adobeで管理されるSaaS インフラストラクチャ）に適用されます。"
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8fbcfcdeb13c452a45e872d939e129703ac5abab
+source-git-commit: e0d8136c987c9896a5474ed390b54917023f21b7
 workflow-type: tm+mt
-source-wordcount: '997'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -26,7 +26,7 @@ ht-degree: 0%
 
 カタログビューでは、ストアフロントが取得できる商品と価格を定義します。 コンポーザブルカタログデータモデル（CCDM）でプロビジョニングされたAdobe Commerce as a Cloud Service インスタンスでは、カタログビューは、Adobe Commerce Optimizerと同じカタログ基盤を使用します。
 
-カタログビューは、カタログソース、ポリシー、価格表を組み合わせて、ストアフロントのカタログコンテキストを定義します。 ポリシーによって、使用可能な製品品揃えが決まります。 マーチャンダイジングルールは、その品揃えの中の商品がどのようにプロモーションおよびランク付けされるかを制御し、すべてのカタログビューに適用するか、特定のビューに合わせてカスタマイズすることができます。 [&#x200B; マーチャンダイジングルールの作成](../merchandising/rules/add.md)を参照してください。
+カタログビューは、カタログソース、ポリシー、価格表を組み合わせて、ストアフロントのカタログコンテキストを定義します。 ポリシーによって、使用可能な製品品揃えが決まります。 マーチャンダイジングルールは、その品揃えの中の商品がどのようにプロモーションおよびランク付けされるかを制御し、すべてのカタログビューに適用するか、特定のビューに合わせてカスタマイズすることができます。 [ マーチャンダイジングルールの作成](../merchandising/rules/add.md)を参照してください。
 
 Commerce財団は、商品と価格に関する信頼できる唯一の情報源です。 商品と価格のデータAdobe Commerce as a Cloud Serviceとのネイティブな連携により、コネクタをインストールしたり、App Builderアプリを使用することなく、単一の方法でCCDMに同期できます。 web サイト、実店舗、ストアビューの設定は、カート、チェックアウト、プロモーション、顧客、注文、決済などを管理するCommerce Foundationに残っています。
 
@@ -52,7 +52,7 @@ Commerce財団は、商品と価格に関する信頼できる唯一の情報源
 
 - [Adobe Commerce as a Cloud Service インスタンスがCCDM](../overview.md)を使用していることを確認します。
 - ストアフロントに必要なカタログデータが入力され、[同期](data-sync.md)されていることを確認します。
-- ストアフロントのコンテキストに必要な[&#x200B; カタログソース &#x200B;](catalog-sources.md)、[&#x200B; ポリシー](policies.md)、および[価格表](pricebooks.md)を特定します。
+- ストアフロントのコンテキストに必要な[ カタログソース ](catalog-sources.md)、[ ポリシー](policies.md)、および[価格表](pricebooks.md)を特定します。
 - B2C カタログビューを手動で作成する必要があるか、ネイティブ同期によって生成されたB2B カタログビューを確認する必要があるかを判断します。
 
 >[!NOTE]
@@ -63,25 +63,25 @@ Commerce財団は、商品と価格に関する信頼できる唯一の情報源
 
 B2C実装でカタログビューを手動で設定する必要がある場合は、このワークフローを使用します。
 
-1. Unified Experience[&#128279;](../../getting-started/admin-unified-experience.md)でCommerce管理者にログインし、CCDMでプロビジョニングされたAdobe Commerce as a Cloud Service インスタンスを選択します。
+1. Unified Experience](../../getting-started/admin-unified-experience.md)で[Commerce管理者にログインし、CCDMでプロビジョニングされたAdobe Commerce as a Cloud Service インスタンスを選択します。
 1. 左側のナビゲーションで、**[!UICONTROL Catalog]** > **[!UICONTROL Catalog Views]**&#x200B;に移動します。
 1. **[!UICONTROL Create catalog view]**&#x200B;を選択します。
 1. カタログビューの名前を入力します。
-1. ストアフロントコンテキストの[&#x200B; カタログソースまたはソース &#x200B;](catalog-sources.md)を選択します。
-1. 関連する[&#x200B; ポリシー](policies.md)をカタログ ビューに関連付けます。
+1. ストアフロントコンテキストの[ カタログソースまたはソース ](catalog-sources.md)を選択します。
+1. 関連する[ ポリシー](policies.md)をカタログ ビューに関連付けます。
 1. 関連する価格表をカタログ ビューに関連付けるには、[価格表の可用性の設定](pricebooks.md)を行います。
 1. カタログビューを作成します。
 
-## B2B カタログビュー
+## B2B シャードカタログのカタログビューの管理
 
-B2B実装の場合、ネイティブ同期により、Commerce FoundationのB2B設定からカタログビュー、ポリシー、価格表が生成されます。 CCDMで重複した構造を手作業で作成するのではなく、Commerce Foundationで基盤となるB2B カタログと企業の関係を管理できます。
+B2B導入の場合、ネイティブ同期により、B2B企業からカタログビュー、ポリシー、価格表が生成され、Commerce Foundationでカタログ構成が共有されます。 CCDMで重複した構造を手作業で作成するのではなく、Commerce Foundationで基盤となるB2B カタログと企業の関係を管理できます。
 
 セットアップ手順については、[共有カタログの作成](../../b2b/catalog-shared-create.md)および[共有カタログへの会社の割り当て](../../b2b/catalog-shared-assign-companies.md)を参照してください。
 
 B2B関係の設定後：
 
 1. [同期](data-sync.md)が完了したことを確認します。
-2. [統合エクスペリエンスのCommerce管理者](../../getting-started/admin-unified-experience.md)の生成されたカタログ ビュー、[&#x200B; ポリシー](policies.md)および[価格表](pricebooks.md)を確認してください。
+2. [統合エクスペリエンスのCommerce管理者](../../getting-started/admin-unified-experience.md)の生成されたカタログ ビュー、[ ポリシー](policies.md)および[価格表](pricebooks.md)を確認してください。
 3. ストアフロントに、会社の予想される製品品揃えと価格が表示されていることを確認します。
 4. カートへの追加、カート、チェックアウトをテストして、製品の在庫状況とトランザクションの価格が、意図したB2B設定に一致することを確認します。
 
@@ -96,7 +96,7 @@ B2B関係の設定後：
 カタログビューを設定した後、ストアフロントのエクスペリエンス全体を確認します。
 
 - 目的のカタログデータが[同期済み](data-sync.md)であることを確認します。
-- カタログ ビューが、意図した[&#x200B; ポリシー](policies.md)および[価格表](pricebooks.md)に関連付けられていることを確認します。
+- カタログ ビューが、意図した[ ポリシー](policies.md)および[価格表](pricebooks.md)に関連付けられていることを確認します。
 - ストアフロントが予想される商品品揃えを返すことを確認します。
 - 対応するCommerce Foundationの価格に対して、表示されている価格を確認します。
 - カートへの追加、カート、チェックアウトをテストします。
@@ -107,10 +107,10 @@ B2B実装の場合は、同期によって生成されたカタログ構造が�
 
 ### ストアフロントに商品が表示されない
 
-- [&#x200B; インスタンスがCCDM](../overview.md)を使用していることを確認します。
+- [ インスタンスがCCDM](../overview.md)を使用していることを確認します。
 - カタログデータが[同期済み](data-sync.md)であることを確認します。
 - ストアフロントが意図したカタログコンテキストを使用していることを確認します。
-- カタログ ビューに関連付けられている[&#x200B; ポリシー](policies.md)を確認します。
+- カタログ ビューに関連付けられている[ ポリシー](policies.md)を確認します。
 
 ### 表示された価格は予想外です
 
@@ -123,11 +123,11 @@ B2B実装の場合は、同期によって生成されたカタログ構造が�
 
 ### CCDM カタログ画面はCommerce管理者には表示されません
 
-[選択したインスタンスがCCDM](../overview.md)を使用しており、Unified Experience[&#128279;](../../getting-started/admin-unified-experience.md)のCommerce Adminにアクセスしていることを確認してください。 カタログサービス v1を実行しているインスタンスには、CCDM管理画面がありません。
+[選択したインスタンスがCCDM](../overview.md)を使用しており、Unified Experience](../../getting-started/admin-unified-experience.md)の[Commerce Adminにアクセスしていることを確認してください。 カタログサービス v1を実行しているインスタンスには、CCDM管理画面がありません。
 
 ## 関連コンテンツ
 
-- [Adobe Commerce as a Cloud Serviceの導入方法](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/getting-started)
+- [Adobe Commerce as a Cloud Serviceの導入方法](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/getting-started)
 - [Adobe Commerce B2B共有カタログの概要](../../b2b/catalog-shared.md)
-- [Adobe Commerce as a Cloud Service リリースノート](https://experienceleague.adobe.com/ja/docs/commerce/cloud-service/release-notes)
+- [Adobe Commerce as a Cloud Service リリースノート](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/release-notes)
 - [カタログの同期](data-sync.md)
