@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 43d0b6e49ef882ec365442c8f4f720af0080feea
+source-git-commit: 9036174783322b99f30951561e34fb21e211e32e
 workflow-type: tm+mt
-source-wordcount: '3172'
+source-wordcount: '3151'
 ht-degree: 0%
 ---
 # カタログの強化
@@ -132,11 +132,7 @@ Commerce インスタンスに関連付けられているAdobe IMS組織は、�
 
 >[!NOTE]
 >
->**[!UICONTROL AI Product Discovery]** メニューには&#x200B;**[!UICONTROL Product Details Page Enrichment (Beta)]**&#x200B;も表示されます。 製品の詳細ページエンリッチメントはベータ版で、まだ一般公開されていません。
-
->[!NOTE]
->
->**[!UICONTROL AI Product Discovery]** メニューには&#x200B;**[!UICONTROL Product Details Page Enrichment (Beta)]**&#x200B;も表示されます。 製品の詳細ページエンリッチメントはベータ版で、まだ一般公開されていません。
+>**[!UICONTROL AI Product Discovery]** メニューには&#x200B;**[!UICONTROL Product Details Page Enrichment]**&#x200B;も表示され、製品詳細ページのエンリッチメントの提案を確認できます。
 
 ### カタログエンリッチメントの設定 {#configure-catalog-enrichment}
 

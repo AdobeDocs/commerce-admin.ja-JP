@@ -2,9 +2,9 @@
 title: AI製品発見リリースノート
 description: カタログとPDPのエンリッチメント機能、修正、アップグレードガイダンス、サポートされているCommerceバージョン、既知の問題について、AI製品発見リリースノートを確認します。
 feature: Release Notes
-source-git-commit: ed404fb8515374a33116ccc811c96548fb14dd35
+source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
 workflow-type: tm+mt
-source-wordcount: '734'
+source-wordcount: '763'
 ht-degree: 0%
 ---
 # AI製品発見リリースノート
@@ -17,11 +17,19 @@ ht-degree: 0%
 
 ## リリース 2.1.3 {#release-2-1-3}
 
-*2026年11月30日*
+*2026年11月26日*
 
 [!BADGE &#x200B; サポート対象]{type=Informative tooltip="サポート対象"} [!DNL Adobe Commerce] 2.4.9、2.4.8、および2.4.7 （PHP 8.3から8.5まで）。[!DNL Adobe Commerce as a Cloud Service]
 
 バージョン 2.1.3では、製品詳細ページのエンリッチメントとカタログのエンリッチメントが、**AI Product Discovery**&#x200B;という新しい管理メニュー項目に統合されています。 さらに、サポートは[!DNL Adobe Commerce as a Cloud Service]に拡張されます。
+
+### 新機能 {#new-features-2-1-3}
+
+![新規](../assets/new.svg) **製品詳細ページのエンリッチメントは一般に利用できます**。
+
+### 修正と改善 {#fixes-2-1-3}
+
+![修正済みの問題](../assets/fix.svg) **[!DNL Adobe Brand Visibility]の命名** – 製品編集ページで、エンリッチされた属性の下のチェックボックスが&#x200B;**[!UICONTROL Override Adobe Brand Visibility provided]**&#x200B;になりました。
 
 ## リリース 2.1.2 {#release-2-1-2}
 
