@@ -1,7 +1,7 @@
 ---
 title: Commerce アカウントの作成とアクセス
 description: '[!DNL Commerce] アカウントを作成し、Adobe IDでログインし、MAGE IDをリンクし、パスワードをリセットし、信頼できるユーザーとアカウントアクセスを共有する方法について説明します。'
-badgePaas: label="PaaSのみ" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"
+badgePaas: label="PaaSのみ" type="Informative" url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"
 exl-id: 45f938c8-9bd9-4bd3-ac12-cce722a61e03
 feature: User Account
 TQID: 'https://experienceleague.adobe.com/yLnMGRFDtzHhx0bEg5QhKJWc2cr-psvuq9RMEhbHX0s'
@@ -56,7 +56,7 @@ ht-degree: 0%
 - [!DNL Commerce]組織の検索方法など、[&#x200B; アカウントの所有権とライセンス &#x200B;](#account-ownership-and-licenses)がアクセスとサポートの使用権限にどのような影響を与えるかを確認します。
 - アカウントへのアクセス権を共有します。
 
-最初のサポートケース [&#128279;](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)を送信するか、特定のストアフロント以外でAdobe Commerce リレーションシップを管理するには、まず[!DNL Commerce] アカウントを作成またはアクセスします。
+最初のサポートケース [&#128279;](https://experienceleague.adobe.com/ja/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)を送信するか、特定のストアフロント以外でAdobe Commerce リレーションシップを管理するには、まず[!DNL Commerce] アカウントを作成またはアクセスします。
 
 [[!DNL Commerce]  アカウントのログインページ &#x200B;](https://account.magento.com/customer/account/login)で[!DNL Commerce] アカウントにアクセスします。 利用可能な情報やサービスは、アカウントの所有権、権限、組織の権限によって異なります。
 
@@ -107,7 +107,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->アカウントを作成した後、Adobeでは、Adobe IDに[2段階認証を設定することをお勧めします](https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/set-up-two-step-verification.html)。
+>アカウントを作成した後、Adobeでは、Adobe IDに[2段階認証を設定することをお勧めします](https://helpx.adobe.com/jp/account/individual/sign-in-and-security/security-and-recovery/set-up-two-step-verification.html)。
 
 ## [!DNL Commerce] アカウントにログイン {#sign-in-to-your-commerce-account}
 
@@ -159,7 +159,7 @@ Adobe IDのパスワードをリセットします。
 | はAdobe IDですが、まだMAGE IDがありません | 他のAdobe製品のみを使用しているか、[!DNL Commerce] アカウントのログインページからログインしたことがありません。 | Adobe IDで[Adobe Commerce アカウント &#x200B;](https://account.magento.com/customer/account/login)にログインします。 | 最初に正常にサインインすると、[!DNL Commerce] アカウントとMAGE IDが作成されます | MAGE IDは自動的に作成され、リンクされます |
 | 古いMAGE IDを持つレガシー[!DNL Commerce]のお客様 | 過去のMAGE IDがあるが、Adobe IDがない | 既存のMAGE IDと同じ電子メールを使用して、<https://account.adobe.com>にAdobe IDを作成します | **[!UICONTROL Sign in with Adobe ID]**&#x200B;を使用して[[!DNL Commerce]  アカウントのログインページ &#x200B;](https://account.magento.com/customer/account/login)にログインします | 既存のMAGE IDは、新しいAdobe IDにリンクされています |
 | 新しい所有者またはメールアドレスへのアカウント転送 | 適切なパスは、現在の所有者と新しい所有者が既にAdobe IDとMAGE IDを持っているかどうかに応じて異なります | [Adobe Commerce アカウントの転送](commerce-account-transfer.md)で転送タイプを特定します。 一部の転送パスでは、一時的な電子メールアドレスが使用されます。 | Adobe IDの電子メールの変更が完了すると、新しいオーナーがサポートリクエストを送信して、サポートレコードを更新できるようにします。 | 新しい所有者には[!DNL Commerce] アカウントがあります。 クラウドプロジェクトの所有権は変更されません。 |
-| クラウドプロジェクトログインのみを使用（accounts.magento.cloud） | クラウドプロジェクトにアクセスできますが、従来の[!DNL Commerce] アカウントにはアクセスできません。 | クラウドプロジェクトにAdobe IDを引き続き使用する | Marketplace/ライセンスが必要な場合は、同じAdobe IDを使用して[[!DNL Commerce]  アカウントのログインページ &#x200B;](https://account.magento.com/customer/account/login)でもログインします。 | 従来の[!DNL Commerce] アカウントとMAGE IDが作成され、Adobe IDにリンクされます。 クラウドプロジェクトへのアクセスは引き続き分離されます。 accounts.magento.cloudとMagento.com ログインを接続するには、[&#x200B; リンク Magento.comとaccounts.magento.cloud アカウントのログイン &#x200B;](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/faq/linking-magento-com-and-accounts-magento-cloud-account-logins)を参照してください。 |
+| クラウドプロジェクトログインのみを使用（accounts.magento.cloud） | クラウドプロジェクトにアクセスできますが、従来の[!DNL Commerce] アカウントにはアクセスできません。 | クラウドプロジェクトにAdobe IDを引き続き使用する | Marketplace/ライセンスが必要な場合は、同じAdobe IDを使用して[[!DNL Commerce]  アカウントのログインページ &#x200B;](https://account.magento.com/customer/account/login)でもログインします。 | 従来の[!DNL Commerce] アカウントとMAGE IDが作成され、Adobe IDにリンクされます。 クラウドプロジェクトへのアクセスは引き続き分離されます。 accounts.magento.cloudとMagento.com ログインを接続するには、[&#x200B; リンク Magento.comとaccounts.magento.cloud アカウントのログイン &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce-knowledge-base/kb/faq/linking-magento-com-and-accounts-magento-cloud-account-logins)を参照してください。 |
 
 [!DNL Commerce]の使用権限を想定しているがMAGE IDが表示されない場合は、これらの使用権限に関連付けられた電子メールアドレスを使用するAdobe IDで[[!DNL Commerce]  アカウント &#x200B;](https://account.magento.com/customer/account/login)にログインします。 MAGE IDまたは使用権限がまだ表示されない場合は、サポートまたはアカウントオーナーにお問い合わせください。
 
@@ -174,7 +174,7 @@ Adobe IDのパスワードをリセットします。
 - アカウント所有者でない場合は、最初に[&#x200B; アカウントを作成し、 [!DNL Commerce]  アカウント &#x200B;](#create-a-commerce-account)を作成してから、アカウント所有者に[共有アクセス &#x200B;](#providing-shared-access-to-your-commerce-account)を許可するように依頼します。これにより、アカウントへのアクセスが制限されます。
 - アカウント所有者が2022年8月以降ログインしていない場合は、MAGE IDと同じメールアドレスでAdobe IDを作成する必要があります。 Shared Accessを付与する前に、Adobe IDをMAGE IDにリンクする必要があります。 「[&#x200B; アカウントにログインする [!DNL Commerce] 方法](#sign-in-to-your-commerce-account)」を参照してください。
 - アカウント所有者が会社を退社した場合、アカウントにアクセスできなくなった場合、またはアカウントを別のメールアドレスに転送する必要がある場合は、[&#x200B; アカウント転送プロセス &#x200B;](commerce-account-transfer.md)を使用して、所有権を新しい連絡先またはメールアドレスに移行します。
-- [&#x200B; サポートケース &#x200B;](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)の送信時に[!DNL Commerce]組織が見つからない場合は、次の点を確認してください。
+- [&#x200B; サポートケース &#x200B;](https://experienceleague.adobe.com/ja/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case)の送信時に[!DNL Commerce]組織が見つからない場合は、次の点を確認してください。
   - 正しい組織を選択したことを確認します。
   - アカウントに必要なサポート資格があることを確認します。
   - 両方とも正しい場合は、サポートまたはアカウントオーナーに連絡して、アカウントと組織の関連付けを調査してください。
@@ -202,4 +202,4 @@ Adobe IDのパスワードをリセットします。
 >- [Share a [!DNL Commerce] account](commerce-account-share.md) – 信頼できるユーザーに制限されたアクセス権を付与する
 >- [Adobe Commerce アカウントを移行](commerce-account-transfer.md) – 新しい連絡先または電子メールアドレスに所有権を移行する
 >- [&#x200B; アカウントを保護 [!DNL Commerce] する](commerce-account-secure.md) – 二段階認証を有効にする
->- [Adobe CommerceのExperience League サポートユーザーガイド &#x200B;](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)：サポートケースの提出と管理
+>- [Adobe CommerceのExperience League サポートユーザーガイド &#x200B;](https://experienceleague.adobe.com/ja/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)：サポートケースの提出と管理
