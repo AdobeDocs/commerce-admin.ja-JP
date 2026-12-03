@@ -42,13 +42,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ae2baff593e99593826d93101aba6a7f7e5d36bb
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: 2658
+source-wordcount: '2660'
 ht-degree: 1%
-
 ---
-
 # ADOBE COMMERCEでのHIPAAへの対応
 
 {{ee-feature}}
@@ -354,4 +352,4 @@ HIPAA-readiness モジュールでは、次の機能がデフォルトで無効�
 
 - **[高度なレポートサービス設定](../../getting-started/business-intelligence.md)** – この設定設定は、分析とレポートにPHIを使用できないように無効になっています。
 
-- **[カタログのエンリッチメント](../../catalog/catalog-enrichment.md)** – この機能は、HIPAA対応の境界外のストアフロントおよびカタログ シグナルを分析する非HIPAA対応AI サービス（[!DNL Commerce Catalog Agent]および[!DNL Adobe LLM Optimizer]）に依存しているため、無効になっています。 この機能を有効にすると、AdobeのHIPAA対応サービスの対象外のシステムにPHIを公開する可能性があります。
+- **[カタログとPDPの強化](../../ai-product-discovery/guide-overview.md)** – この機能は、HIPAA対応の境界外のストアフロントとカタログシグナルを分析する非HIPAA対応AI サービス（[!DNL Commerce Catalog Agent]および[!DNL Adobe Brand Visibility]）に依存しているため、無効になっています。 この機能を有効にすると、AdobeのHIPAA対応サービスの対象外のシステムにPHIを公開する可能性があります。

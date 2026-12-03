@@ -34,18 +34,14 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '492'
+source-wordcount: '467'
 ht-degree: 0%
 ---
 # 製品ワークスペース
 
 製品ワークスペースは、使用する属性セットによってフィールドの選択が変わりますが、基本的にはすべての製品タイプで同じです。 製品属性がフォームの上部にあり、その後に製品情報の拡張可能なセクションが続きます。 新しい製品を初めて保存すると、フォームの左上に&#x200B;_[!UICONTROL Store View]_&#x200B;の選択画面が表示されます。
-
->[!NOTE]
->
->適用されたカタログのエンリッチメントの更新は、フォームの上部および&#x200B;**[!UICONTROL Content]** セクションの製品名に表示されます。 詳しくは、[&#x200B; カタログの強化](catalog-enrichment.md)を参照してください。
 
 ![製品ワークスペース &#x200B;](./assets/product-workspace-ee.png){width="700" zoomable="yes"}
 

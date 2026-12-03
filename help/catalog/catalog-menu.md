@@ -24,9 +24,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4bf2ad3e392f1a53859b647f64419736acc8d997
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '222'
+source-wordcount: '167'
 ht-degree: 0%
 ---
 # [!UICONTROL Catalog] メニュー
@@ -70,9 +70,3 @@ _管理者_ サイドバーで、**[!UICONTROL Catalog]**&#x200B;をクリック
 Adobe Commerce B2Bがインストールされ、有効になっているストアの場合、[共有カタログ &#x200B;](/help/b2b/catalog-shared.md)を使用すると、異なる企業でカスタム価格を利用できるようになります。
 
 ![共有カタログ製品](./assets/shared-catalog-setup.png){width="700" zoomable="yes"}
-
-## [!UICONTROL Catalog enrichment]
-
-[!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"}
-
-[&#x200B; カタログのエンリッチメント &#x200B;](catalog-enrichment.md)を使用して、AIが提案した改善をレビューし、製品名と長い説明に適用することで、カタログがLLMとAI支援の発見で正確に表現されます。

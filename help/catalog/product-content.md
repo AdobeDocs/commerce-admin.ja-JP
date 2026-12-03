@@ -29,18 +29,14 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '325'
+source-wordcount: '302'
 ht-degree: 0%
 ---
 # 製品設定 – [!UICONTROL Content]
 
 「_[!UICONTROL Content]_」セクションは、製品ページに表示されるメイン製品の説明を入力および編集するために使用されます。 短い説明は、ほとんどのRSS フィードで使用でき、[&#x200B; テーマ &#x200B;](../content-design/themes.md)に応じて、カタログリストにも表示される場合があります。
-
->[!NOTE]
->
->カタログの強化により、AIが提案した更新内容を、このセクションの製品名と長い説明に適用できます。 詳しくは、[&#x200B; カタログの強化](catalog-enrichment.md)を参照してください。
 
 ## [!DNL Page Builder]に製品の説明を追加
 
