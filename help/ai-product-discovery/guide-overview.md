@@ -2,9 +2,9 @@
 title: AIによる商品の発見
 description: '[!DNL Adobe Commerce] カタログのエンリッチメントとPDPのエンリッチメントが、AI製品の発見のために構造化された製品データと買い物客に焦点を当てたコピーのギャップをどのように解決するかをご覧ください。'
 role: Admin, User, Leader
-source-git-commit: f2cf82dad7ec3c86a3b9a0a5635556ac2e77dd05
+source-git-commit: 1289923f2ce126f0b4dd018715258b3afbf9cb1c
 workflow-type: tm+mt
-source-wordcount: '863'
+source-wordcount: '893'
 ht-degree: 0%
 ---
 # AI製品の発見
@@ -18,6 +18,10 @@ ht-degree: 0%
 - カタログデータ、サービス、管理者アクセスを担当する[!DNL Adobe Commerce]人の管理者。
 
 ## 製品の発見が重要な理由
+
+次の動画では、商品レコメンデーションが重要な理由と、Adobe Commerceを使用して、AI エージェントが商品にアクセスし、理解し、買い物客の意図に合わせる方法を解説します。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3492324?captions=jpn)
 
 顧客は、商品名や技術的な属性を正確に検索するのではなく、ニーズ、用途、嗜好を説明することが多いです。 AI エージェントは、これらの要求と関連製品を一致させるために、買い物客にとって構造化された有意義な製品情報を必要としています。
 
