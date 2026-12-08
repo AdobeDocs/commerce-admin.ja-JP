@@ -2,9 +2,9 @@
 title: AI製品発見リリースノート
 description: カタログとPDPのエンリッチメント機能、修正、アップグレードガイダンス、サポートされているCommerceバージョン、既知の問題について、AI製品発見リリースノートを確認します。
 feature: Release Notes
-source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
+source-git-commit: 35b6eb0dd9e986bb61c5399873d7e0582f177b67
 workflow-type: tm+mt
-source-wordcount: '763'
+source-wordcount: '890'
 ht-degree: 0%
 ---
 # AI製品発見リリースノート
@@ -14,6 +14,22 @@ ht-degree: 0%
 ![新機能](../assets/new.svg)
 ![修正された問題](../assets/fix.svg)修正と改善
 ![既知の問題](../assets/bug.svg)既知の問題
+
+## リリース 2.1.4 {#release-2-1-4}
+
+*2026年12月8日*
+
+[!BADGE &#x200B; サポートされている]{type=Informative tooltip="サポート対象"} [!DNL Adobe Commerce] 2.4.9、2.4.8、および2.4.7 （PHP 8.3から8.5まで）。
+
+バージョン 2.1.4では、管理者がストアベース URLとは異なるホストまたはポートから提供される場合に、Adobe IDでログインする際に発生する問題を修正しました。
+
+### 修正と改善 {#fixes-2-1-4}
+
+![修正済みの問題&#x200B;](../assets/fix.svg)**カスタム管理者URLでのAdobe ID ログイン** – 管理者URLがストアのベース URLとは異なるホストまたはポートを使用する場合に、Adobe IDでログインできるようになりました。 以前は、ログインに失敗し、「`This page must be opened by the catalog-enrichment component.` No configuration changes are required.」というエラーが表示されていました。
+
+>[!IMPORTANT]
+>
+>テーマがカタログエンリッチメント拡張機能の`app.phtml` テンプレートを上書きする場合は、拡張機能テンプレートと同様に、テーマを更新してリクエストを`CommerceServicesConfig::getCommerceBaseUrl()`に渡します。 この変更を行わないと、アップグレード後にカタログエンリッチメントページの読み込みに失敗します。
 
 ## リリース 2.1.3 {#release-2-1-3}
 
