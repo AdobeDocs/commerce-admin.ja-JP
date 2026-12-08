@@ -39,14 +39,14 @@ topic_v2:
     internal-label: Customer engagement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: fe1b5eaa3b540d86c6657616eaa7d16accb9116e
 workflow-type: tm+mt
-source-wordcount: '2339'
+source-wordcount: '2736'
 ht-degree: 0%
 ---
 # クーポンコード
 
-クーポンコードは、一連の条件が満たされたときに割引を適用するために[&#x200B; カート価格ルール &#x200B;](price-rules-cart.md)と共に使用されます。 例えば、特定の顧客グループや一定額の買い物をした人向けにクーポンコードを作成することができます。 クーポンを購入に適用するには、お客様はクーポンコードをカートに入力するか、_実店舗_&#x200B;のレジで入力します。 店舗でクーポンを使用する方法をいくつか紹介します。
+クーポンコードは、一連の条件が満たされたときに割引を適用するために[ カート価格ルール ](price-rules-cart.md)と共に使用されます。 例えば、特定の顧客グループや一定額の買い物をした人向けにクーポンコードを作成することができます。 クーポンを購入に適用するには、お客様はクーポンコードをカートに入力するか、_実店舗_&#x200B;のレジで入力します。 店舗でクーポンを使用する方法をいくつか紹介します。
 
 - 顧客にクーポンをメールで送信
 - 印刷されたクーポンの作成
@@ -75,7 +75,7 @@ Commerceでは、デフォルトで、クーポンコードを作成するため
 
 自動生成されたクーポンコードの長さと形式は、設定によって制御されます。 文字は、すべての数字、すべての文字、または組み合わせに設定できます。 一定の間隔でダッシュを挿入して読みやすくし、接頭辞と接尾辞を追加して、コードを特定のキャンペーンまたはイニシアチブに関連付けることができます。
 
-1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;に移動します。
+1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**に移動します。
 
 1. 左側のパネルで、**[!UICONTROL Customers]**&#x200B;を展開し、**[!UICONTROL Promotions]**&#x200B;を選択します。
 
@@ -107,11 +107,11 @@ Commerceでは、デフォルトで、クーポンコードを作成するため
 
 >[!NOTE]
 >
->[!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"} クーポンを作成する前に、`bin/magento cron:run` コマンドを使用して、cronが実行されていることを確認します。 詳しくは、_設定ガイド_&#x200B;の「[&#x200B; コマンドラインからcronを実行する](https://experienceleague.adobe.com/ja/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#run-cron-from-the-command-line)」を参照してください。
+>[!BADGE PaaSのみ]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud プロジェクト（Adobeで管理されるPaaS インフラストラクチャ）とオンプレミス プロジェクトにのみ適用されます。"} クーポンを作成する前に、`bin/magento cron:run` コマンドを使用して、cronが実行されていることを確認します。 詳しくは、_設定ガイド_&#x200B;の「[ コマンドラインからcronを実行する](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#run-cron-from-the-command-line)」を参照してください。
 
 ### 方法1：特定のクーポンを作成する
 
-1. 手順に従って、[&#x200B; カート価格ルール &#x200B;](price-rules-cart.md)を作成します。
+1. 手順に従って、[ カート価格ルール ](price-rules-cart.md)を作成します。
 
 1. **[!UICONTROL Rule Information]** セクションで、**[!UICONTROL Coupon]**&#x200B;を`Specific Coupon`に設定します。
 
@@ -134,7 +134,7 @@ Commerceでは、デフォルトで、クーポンコードを作成するため
 
 1. クーポンを一定期間有効にするには、次の操作を行います。
 
-   - ![Magento Open Source](../assets/open-source.svg) （Magento Open Sourceのみ） **開始**&#x200B;および&#x200B;**開始**&#x200B;の日付を完了します。 日付を選択するには、各フィールドの横にある&#x200B;**カレンダー** （![&#x200B; カレンダーアイコン &#x200B;](../assets/icon-calendar.png)）アイコンをクリックします。 日付範囲を空のままにすると、ルールの有効期限は切れません。
+   - ![Magento Open Source](../assets/open-source.svg) （Magento Open Sourceのみ） **開始**&#x200B;および&#x200B;**開始**&#x200B;の日付を完了します。 日付を選択するには、各フィールドの横にある&#x200B;**カレンダー** （![ カレンダーアイコン ](../assets/icon-calendar.png)）アイコンをクリックします。 日付範囲を空のままにすると、ルールの有効期限は切れません。
 
    - ![Adobe Commerce](../assets/adobe-logo.svg) （Adobe Commerceのみ）次のいずれかの操作を行います。
 
@@ -142,11 +142,11 @@ Commerceでは、デフォルトで、クーポンコードを作成するため
 
      - ページの右上隅にある「**[!UICONTROL Schedule New Update]**」をクリックします。
 
-       ![&#x200B; スケジュールの更新](./assets/coupon-schedule-new-update.png){width="600" zoomable="yes"}
+       ![ スケジュールの更新](./assets/coupon-schedule-new-update.png){width="600" zoomable="yes"}
 
      - **[!UICONTROL Update Name]**&#x200B;と&#x200B;**[!UICONTROL Description]**&#x200B;を入力します。
 
-     - カレンダー（![&#x200B; カレンダーアイコン &#x200B;](../assets/icon-calendar.png)）から&#x200B;**開始日**&#x200B;と&#x200B;**[!UICONTROL End Date]**&#x200B;を選択します。 日付範囲を空のままにすると、ルールの有効期限は切れません。
+     - カレンダー（![ カレンダーアイコン ](../assets/icon-calendar.png)）から&#x200B;**開始日**&#x200B;と&#x200B;**[!UICONTROL End Date]**&#x200B;を選択します。 日付範囲を空のままにすると、ルールの有効期限は切れません。
 
      - 完了したら、**[!UICONTROL Save]**&#x200B;をクリックします。
 
@@ -154,17 +154,17 @@ Commerceでは、デフォルトで、クーポンコードを作成するため
 
      **オプション 2:**&#x200B;既存の更新プログラムに割り当てる：
 
-     - **[!UICONTROL Assign to Another Update]**&#x200B;を選択します。
+     - Select **[!UICONTROL Assign to Another Update]**。
 
      - リストで更新プログラムを見つけて、**[!UICONTROL Select]**&#x200B;をクリックします。
 
-1. 必要に応じて[&#x200B; カート価格ルール &#x200B;](price-rules-cart.md)を完了します。
+1. 必要に応じて[ カート価格ルール ](price-rules-cart.md)を完了します。
 
 ### 方法2：クーポンのバッチを生成する
 
 割引クーポンの生成は非同期操作で、バックグラウンドで実行されるため、操作が完了するのを待たずに管理者で作業を続けることができます。 タスクが完了すると、メッセージが表示されます。
 
-1. 手順に従って、[&#x200B; カート価格ルール &#x200B;](price-rules-cart.md)を作成します。
+1. 手順に従って、[ カート価格ルール ](price-rules-cart.md)を作成します。
 
 1. 「**[!UICONTROL Coupon Code]**」で、「**[!UICONTROL Use Auto Generation]**」チェックボックスを選択します。
 
@@ -213,41 +213,64 @@ Commerceでは、デフォルトで、クーポンコードを作成するため
 
 ファイル形式を選択して&#x200B;**[!UICONTROL Export]**&#x200B;をクリックすると、クーポンコードをCSVまたはExcel XML ファイルに書き出すことができます。
 
-クーポンコードを削除するには、リストから1つ以上のコードを選択します。 **[!UICONTROL Actions]** セレクターから`Delete`を選択し、**[!UICONTROL Submit]**&#x200B;をクリックします。
+クーポンコードを削除するには、リストから1つ以上のコードを選択します。 **[!UICONTROL Actions]** セレクターからSelect `Delete`を選択し、**[!UICONTROL Submit]**&#x200B;をクリックします。
 
 ### 方法3：カスタムクーポンコード
 
-[!BADGE SaaSのみ]{type=Positive url="https://experienceleague.adobe.com/ja/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce as a Cloud ServiceおよびAdobe Commerce Optimizer プロジェクト（Adobeが管理するSaaS インフラストラクチャ）にのみ適用されます。"}
+[!BADGE SaaSのみ]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce as a Cloud ServiceおよびAdobe Commerce Optimizer プロジェクト（Adobeが管理するSaaS インフラストラクチャ）にのみ適用されます。"}
 
-[&#x200B; カート価格ルール &#x200B;](price-rules-cart.md)を作成した後、ルールにカスタムクーポンコードを手動で追加できます。
+[ カート価格ルール ](price-rules-cart.md)を作成した後、ルールにカスタムクーポンコードを手動で追加できます。
 
-1. _管理者_ サイドバーで、**[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;に移動し、カスタムクーポンコードを追加するルールを選択します。
+1. _管理者_ サイドバーで、**[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**に移動し、カスタムクーポンコードを追加するルールを選択します。
 
-1. **[!UICONTROL Manage Coupon Codes]** セクションを展開し、**[!UICONTROL Add Coupon Code]**&#x200B;をクリックします。
+1. **[!UICONTROL Manage Coupon Codes]** セクションを展開し、**[!UICONTROL Add Custom Coupon]**&#x200B;をクリックします。
 
-   ![&#x200B; カスタムクーポンコード &#x200B;](./assets/custom-coupon-codes.png){width="600" zoomable="yes"}
+   グリッドには、各クーポンの有効期限をストアのタイムゾーンに表示する&#x200B;**[!UICONTROL Expiration]**&#x200B;列が含まれています。 この列でグリッドをフィルタリングして並べ替えることができます。
 
-1. **[!UICONTROL Add Custom Coupon]** ダイアログで、カート価格ルールに使用するクーポンコードを入力し、**[!UICONTROL Save]**&#x200B;をクリックします。
+   ![ カスタムクーポンコード ](./assets/custom-coupon-codes.png){width="600" zoomable="yes"}
 
-   ![&#x200B; クーポンコードを追加](./assets/add-custom-coupon.png){width="600" zoomable="yes"}
+1. **[!UICONTROL Add Custom Coupon]** ダイアログで、カート価格ルールに使用するクーポンコードを入力します。
+
+1. （オプション）ルールで&#x200B;**[!UICONTROL Use individual coupon expiration dates]**&#x200B;が有効になっている場合は、_カレンダー_ （![ カレンダーアイコン ](../assets/icon-calendar.png)）を使用して、クーポンの&#x200B;**[!UICONTROL Expiration Date]**&#x200B;を選択します。 日付と時刻は店舗のタイムゾーンです。 独自の有効期限のないクーポンの場合、フィールドを空のままにします。
+
+1. **[!UICONTROL Save]**&#x200B;をクリックします。
+
+   ![ クーポンコードを追加](./assets/add-custom-coupon.png){width="600" zoomable="yes"}
 
 1. **[!UICONTROL Save]**&#x200B;をクリックして、買い物かごの価格ルールを更新します。
 
 カスタムクーポンコードを削除するには、グリッドで削除するコードを選択し、**[!UICONTROL Actions]** セレクターから&#x200B;**[!UICONTROL Delete]**&#x200B;を選択します。
 
-カスタムクーポンコードを編集したり、使用状況の詳細を確認したりするには、**[!UICONTROL Actions]**&#x200B;列の&#x200B;**[!UICONTROL Edit]**&#x200B;をクリックします。
+カスタムクーポンコードを編集したり、有効期限を変更したり、使用状況の詳細を確認したりするには、**[!UICONTROL Actions]**&#x200B;列の&#x200B;**[!UICONTROL Edit]**&#x200B;をクリックします。
 
 <InlineAlert variant="info" slots="text"/>
 
 カート価格ルールに属するメインのクーポンコードは、編集または削除できません。
 
-![&#x200B; クーポンコードを編集](./assets/edit-coupon-code.png){width="600" zoomable="yes"}
+![ クーポンコードを編集](./assets/edit-coupon-code.png){width="600" zoomable="yes"}
+
+クーポンコードをエクスポートすると、ファイルには`Expiration (UTC)`列が含まれ、各クーポンの有効期限はUTCになります。
+
+#### クーポン有効期限
+
+デフォルトでは、カート価格ルールのすべてのクーポンコードは、ルールの&#x200B;**[!UICONTROL To]**&#x200B;日に有効期限が切れます。 個別のカスタムクーポンコードを異なる時間で終了する（例えば、ソーシャルメディアのコードよりも早く終了するメールキャンペーンのコードなど）には、[ ルール設定](price-rules-cart-create.md#step-1-add-a-rule)で&#x200B;**[!UICONTROL Use individual coupon expiration dates]**&#x200B;をオンにします。 このオプションは、**[!UICONTROL Coupon]**&#x200B;が`Specific Coupon`に設定され、**[!UICONTROL Use Auto Generation]**&#x200B;がオフになっているルールで使用できます。
+
+![個別のクーポンの有効期限を使用](./assets/price-rule-cart-coupon-settings-ee.png){width="600" zoomable="yes"}
+
+オプションがオンになっている場合：
+
+- 各カスタムクーポンコードは、独自の有効期限またはルールの&#x200B;**[!UICONTROL To]**&#x200B;日のいずれか早い方で機能しなくなります。 ルールの&#x200B;**[!UICONTROL To]**&#x200B;日より後の有効期限は無効です。
+- 有効期限のないクーポンコードは、ルールの&#x200B;**[!UICONTROL From]**&#x200B;日と&#x200B;**[!UICONTROL To]**&#x200B;日に続きます。
+- 過去の有効期限は保存できません。
+- ルールのメインクーポンコードには、独自の有効期限がありません。
+
+このオプションを無効にすると、クーポンの有効期限は保存されますが、適用されません。また、すべてのクーポンコードはルールの日付に従います。
 
 #### カスタムクーポンコードの一括インポート
 
-あらかじめ定義されたクーポンコードのリストがある場合は、各コードを個別に追加するのではなく、CSV ファイルからカート価格ルールに添付することができます。 CSV ファイルは、クーポンコードを含む1つの列で構成する必要があります。
+あらかじめ定義されたクーポンコードのリストがある場合は、各コードを個別に追加するのではなく、CSV ファイルからカート価格ルールに添付することができます。 CSV ファイルは、クーポンコードを含む1つの列で構成するか、各コードの有効期限をオプションで含めることができます。
 
-1. _管理者_ サイドバーで、**[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;に移動し、カスタムクーポンコードを読み込むルールを選択します。
+1. _管理者_ サイドバーで、**[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**に移動し、カスタムクーポンコードを読み込むルールを選択します。
 
 1. **[!UICONTROL Manage Coupon Codes]** セクションを展開し、**[!UICONTROL Import]**&#x200B;をクリックします。
 
@@ -268,15 +291,39 @@ Commerceでは、デフォルトで、クーポンコードを作成するため
 
    {style="table-layout:auto"}
 
+   有効期限を設定するには、`code`列と`expiration_date`列のヘッダー行を追加します。 複数の列を持つファイルには、ヘッダー行を含める必要があります。 他の列は無視されます。
+
+   | 列 | 説明 |
+   |--------|-------------|
+   | `code` | 必須。 クーポンコード。 |
+   | `expiration_date` | オプション。 有効期限（UTC）（`YYYY-MM-DD`または`YYYY-MM-DD HH:MM:SS`形式）。 時間のない日付は、その日（`23:59:59` UTC）の終わりに有効期限が切れます。 独自の有効期限のないクーポンの値は空のままにします。 |
+
+   {style="table-layout:auto"}
+
+   例：
+
+   ```csv
+   code,expiration_date
+   NEWSLETTER10,2027-04-15
+   INFLUENCER10,2027-04-30 18:00:00
+   VIP10,
+   ```
+
+   >[!NOTE]
+   >
+   >有効期限は、**[!UICONTROL Use individual coupon expiration dates]**&#x200B;がルールに対して有効になっている場合にのみ適用されます。 このオプションを無効にすると、日付は読み込まれますが適用されません。読み込み結果には通知が表示されます。
+   >
+   >過去の日付を持つ行は読み込まれず、無効と報告されます。 日付形式が無効な行も読み込まれません。 既に存在するコードはスキップされ、有効期限は更新されません。
+
    ファイルを選択すると、読み込む準備ができているコードの数と、ファイルの最初のコードのサンプルを示す&#x200B;**[!UICONTROL Preview]**&#x200B;がダイアログに表示されます。
 
-   ![&#x200B; クーポンのインポート ダイアログ &#x200B;](./assets/import-custom-coupons.png){width="600" zoomable="yes"}
+   ![ クーポンのインポート ダイアログ ](./assets/import-custom-coupons.png){width="600" zoomable="yes"}
 
 1. **[!UICONTROL Import]**&#x200B;をクリックします。 このダイアログには、インポート用にキューに入れられたコードの数と、スキップされた既存のコードのリストが表示されます。
 
-   ![&#x200B; クーポン結果の読み込み](./assets/import-coupons-result.png){width="600" zoomable="yes"}
+   ![ クーポン結果の読み込み](./assets/import-coupons-result.png){width="600" zoomable="yes"}
 
-インポートの進行状況と詳細な結果を監視するには、**[!UICONTROL View progress in Bulk Actions Log]**&#x200B;をクリックするか、**[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**&#x200B;に移動します。 各インポートは、**[!UICONTROL Bulk Actions]**&#x200B;に1つのエントリとして表示され、エントリを選択します。
+インポートの進行状況と詳細な結果を監視するには、**[!UICONTROL View progress in Bulk Actions Log]**&#x200B;をクリックするか、**[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**に移動します。 各インポートは、**[!UICONTROL Bulk Actions]**に1つのエントリとして表示され、エントリを選択します。
 
 ## クーポンレポート
 
@@ -284,11 +331,11 @@ _クーポン_ レポートは、特定の日付範囲内に使用された各�
 
 次の例では、2人の顧客がクーポンコード「H20」を使用しました。 一方の注文は請求済みですが、もう一方は&#x200B;_保留中_&#x200B;です。 「予測される販売小計」、「販売割引」、「販売合計」の各列には、両方の注文の合計金額が表示されますが、「小計」、「割引」、「合計」の各列には、実際の請求済み注文のみが表示されます。 レポートの各行は、1つのクーポンプロモーションを表します。
 
-![&#x200B; クーポンレポート &#x200B;](./assets/reports-coupons.png){width="600" zoomable="yes"}
+![ クーポンレポート ](./assets/reports-coupons.png){width="600" zoomable="yes"}
 
 ### レポートの実行
 
-1. _管理者_ サイドバーで、**[!UICONTROL Reports]** > _[!UICONTROL Sales]_>**[!UICONTROL Coupons]**&#x200B;に移動します。
+1. _管理者_ サイドバーで、**[!UICONTROL Reports]** > _[!UICONTROL Sales]_>**[!UICONTROL Coupons]**に移動します。
 
 1. 複数のストアビューがある場合は、左上隅に&#x200B;**[!DNL Store View]**&#x200B;を設定して、レポートの範囲を確立します。
 
@@ -296,11 +343,11 @@ _クーポン_ レポートは、特定の日付範囲内に使用された各�
 
    次に、「**[!UICONTROL Coupons]**」チェックボックスをクリックして「**[!UICONTROL Refresh]**」をクリックします。
 
-   ![&#x200B; クーポンレポート – 統計を更新](./assets/reports-coupons-refresh-statistics.png){width="600" zoomable="yes"}
+   ![ クーポンレポート – 統計を更新](./assets/reports-coupons-refresh-statistics.png){width="600" zoomable="yes"}
 
 1. データをフィルタリングするには、次の操作を行います。
 
-   ![&#x200B; クーポンレポート – フィルター](./assets/reports-coupons-filters.png){width="600" zoomable="yes"}
+   ![ クーポンレポート – フィルター](./assets/reports-coupons-filters.png){width="600" zoomable="yes"}
 
    - **[!UICONTROL Date Used]**&#x200B;を次のいずれかに設定します：
 
@@ -317,7 +364,7 @@ _クーポン_ レポートは、特定の日付範囲内に使用された各�
 
    - レポートの日付範囲を定義するには、**開始日**&#x200B;および&#x200B;**終了日**&#x200B;をM/D/YY形式で入力します。
 
-   - 特定の[注文ステータス &#x200B;](../stores-purchase/order-status.md)のレポートを印刷するには、**[!UICONTROL Order Status]**&#x200B;を`Specified`に設定し、リストから注文ステータスを選択します。
+   - 特定の[注文ステータス ](../stores-purchase/order-status.md)のレポートを印刷するには、**[!UICONTROL Order Status]**&#x200B;を`Specified`に設定し、リストから注文ステータスを選択します。
 
    - レポートからデータを含まない行を省略するには、**[!UICONTROL Empty Rows]**&#x200B;を`No`に設定します。
 
