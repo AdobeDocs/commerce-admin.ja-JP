@@ -47,15 +47,15 @@ CAPTCHAとは、コンピューター（または「ボット」）ではなく�
 
 CAPTCHAは、画像の右上隅にあるリロードアイコンをクリックすることで、必要に応じて何度でもリロードできます。 CAPTCHAは完全に設定可能であり、毎回、または定義された数のログイン試行失敗後にのみ設定できます。
 
-![CAPTCHAでログイン ](./assets/customer-account-login-captcha.png){width="700" zoomable="yes"}
+![CAPTCHAでログイン &#x200B;](./assets/customer-account-login-captcha.png){width="700" zoomable="yes"}
 
 ## 管理者用CAPTCHAの設定
 
-セキュリティをさらに強化するために、管理者のログインとパスワードを忘れたページにCAPTCHAを追加できます。 管理者ユーザーは、画像の右上隅にある「_リロード_ ![ リロードアイコン ](./assets/CAPTCHA-icon-reload.png)」アイコンをクリックして、表示されたCAPTCHAをリロードできます。 リロード数は無制限です。
+セキュリティをさらに強化するために、管理者のログインとパスワードを忘れたページにCAPTCHAを追加できます。 管理者ユーザーは、画像の右上隅にある「_リロード_ ![&#x200B; リロードアイコン &#x200B;](./assets/CAPTCHA-icon-reload.png)」アイコンをクリックして、表示されたCAPTCHAをリロードできます。 リロード数は無制限です。
 
 ![管理者 – CAPTCHA](./assets/security-captcha-admin.png){width="300"}でログイン
 
-1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**に移動します。
+1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;に移動します。
 
 1. 左側のパネルで、**[!UICONTROL Advanced]**&#x200B;を展開し、**[!UICONTROL Admin]**&#x200B;を選択します。
 
@@ -81,7 +81,7 @@ CAPTCHAは、画像の右上隅にあるリロードアイコンをクリック�
    - **[!UICONTROL Displaying Modes]**&#x200B;を次のいずれかに設定します：
 
      - `Always` – 管理者にログインするには、常にCAPTCHAが必要です。
-     - `After number of attempts to login` – このオプションは、管理者ログインフォームにのみ適用されます。 選択すると、_[!UICONTROL Number of Unsuccessful Attempts to Login]_フィールドが表示されます。 許可するログイン試行回数を入力します。 0 （ゼロ）の値は、表示モードを`Always`に設定することと似ています。
+     - `After number of attempts to login` – このオプションは、管理者ログインフォームにのみ適用されます。 選択すると、_[!UICONTROL Number of Unsuccessful Attempts to Login]_&#x200B;フィールドが表示されます。 許可するログイン試行回数を入力します。 0 （ゼロ）の値は、表示モードを`Always`に設定することと似ています。
 
      失敗したログイン試行回数を追跡するには、1つの電子メールアドレスと1つのIP アドレスからログインするたびにカウントされます。 同じIP アドレスから許可されるログイン試行の最大数は1,000です。 この制限は、CAPTCHAが有効になっている場合にのみ適用されます。
 
@@ -101,9 +101,9 @@ CAPTCHAは、画像の右上隅にあるリロードアイコンをクリック�
 
 お客様は、アカウントにログインするたびに、またはログインに失敗した後に、CAPTCHAを入力する必要があります。 さらに、ストアフロント全体で使用される多数のフォームを設定して、CAPTCHAによる検証を必要とすることができます。
 
-![ チェックアウト中のCAPTCHA](./assets/storefront-checkout-payment-captcha.png){width="700" zoomable="yes"}
+![&#x200B; チェックアウト中のCAPTCHA](./assets/storefront-checkout-payment-captcha.png){width="700" zoomable="yes"}
 
-1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**に移動します。
+1. _管理者_ サイドバーで、**[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;に移動します。
 
 1. 左側のパネルで、**[!UICONTROL Customers]**&#x200B;を展開し、**[!UICONTROL Customer Configuration]**&#x200B;を選択します。
 
@@ -127,7 +127,7 @@ CAPTCHAは、画像の右上隅にあるリロードアイコンをクリック�
      - `Contact Us`
      - `Change password`
      - `Share Wishlist Form`
-     - `Payflow Pro` （[ セキュリティパッチ ](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/troubleshooting/payments/paypal-payflow-pro-active-carding-activity.html) _ナレッジベース_&#x200B;の記事を参照）
+     - `Payflow Pro` （[&#x200B; セキュリティパッチ &#x200B;](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/troubleshooting/payments/paypal-payflow-pro-active-carding-activity.html) _ナレッジベース_&#x200B;の記事を参照）
      - `Send to Friend Form` ![Magento Open Source](../assets/open-source.svg) （Magento Open Sourceのみ）
      - `Add Gift Card Code` ![Adobe Commerce](../assets/adobe-logo.svg) （Adobe Commerceのみ）
      - `Create company` ![Adobe Commerce B2B](../assets/b2b.svg) （Adobe Commerce B2Bでのみ利用可能）
