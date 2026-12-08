@@ -38,11 +38,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: b9626700040bdf9de5aa9a987dec28a08243a9e1
 workflow-type: tm+mt
-source-wordcount: 992
+source-wordcount: '992'
 ht-degree: 0%
-
 ---
-
 # CAPTCHA
 
 CAPTCHAとは、コンピューター（または「ボット」）ではなく、人間がサイトとやり取りすることを保証するビジュアルデバイスです。 CAPTCHAは、_Completely Automated Public Turing testの頭字語で、コンピューターと人間を区別します_。 これは、管理者アクセスと、登録された顧客によって開始されたさまざまなストアフロントアクションの両方に使用できます。 Adobe CommerceとMagento Open Sourceは、このトピックと[Google reCAPTCHA](security-google-recaptcha.md)に記載されている標準CAPTCHAをサポートしています。
@@ -75,15 +73,15 @@ CAPTCHAは、画像の右上隅にあるリロードアイコンをクリック�
 
      独自のフォントを追加するには、フォントファイルがCommerceのインストールと同じディレクトリに存在し、`app/code/Magento/Captcha/etc`のCaptcha モジュールの`config.xml` ファイルで宣言されている必要があります。
 
-   - CAPTCHAを使用する次の&#x200B;**[!UICONTROL Forms]**&#x200B;のいずれかを選択します。 複数のフォームを選択するには、Ctrl キー（PC）またはCommand キー（Mac）を押します。
+   - CAPTCHAを使用する次の&#x200B;**[!UICONTROL Forms]**&#x200B;のいずれかをSelectします。 複数のフォームを選択するには、Ctrl キー（PC）またはCommand キー（Mac）を押します。
 
-      - `Admin Login`
-      - `Admin Forgot Password`
+     - `Admin Login`
+     - `Admin Forgot Password`
 
    - **[!UICONTROL Displaying Modes]**&#x200B;を次のいずれかに設定します：
 
-      - `Always` – 管理者にログインするには、常にCAPTCHAが必要です。
-      - `After number of attempts to login` – このオプションは、管理者ログインフォームにのみ適用されます。 選択すると、_[!UICONTROL Number of Unsuccessful Attempts to Login]_&#x200B;フィールドが表示されます。 許可するログイン試行回数を入力します。 0 （ゼロ）の値は、表示モードを`Always`に設定することと似ています。
+     - `Always` – 管理者にログインするには、常にCAPTCHAが必要です。
+     - `After number of attempts to login` – このオプションは、管理者ログインフォームにのみ適用されます。 選択すると、_[!UICONTROL Number of Unsuccessful Attempts to Login]_&#x200B;フィールドが表示されます。 許可するログイン試行回数を入力します。 0 （ゼロ）の値は、表示モードを`Always`に設定することと似ています。
 
      失敗したログイン試行回数を追跡するには、1つの電子メールアドレスと1つのIP アドレスからログインするたびにカウントされます。 同じIP アドレスから許可されるログイン試行の最大数は1,000です。 この制限は、CAPTCHAが有効になっている場合にのみ適用されます。
 
@@ -119,25 +117,25 @@ CAPTCHAは、画像の右上隅にあるリロードアイコンをクリック�
 
      独自のフォントを追加するには、フォントファイルがCommerce インストールと同じディレクトリに存在し、CAPTCHA モジュールの`config.xml` ファイルで宣言されている必要があります。
 
-   - CAPTCHAを使用する次の&#x200B;**[!UICONTROL Forms]**&#x200B;のいずれかを選択します。 複数のフォームを選択するには、Ctrl キー（PC）またはCommand キー（Mac）を押します。
+   - CAPTCHAを使用する次の&#x200B;**[!UICONTROL Forms]**&#x200B;のいずれかをSelectします。 複数のフォームを選択するには、Ctrl キー（PC）またはCommand キー（Mac）を押します。
 
-      - `Applying coupon code`
-      - `Checkout/Placing Order`
-      - `Create user`
-      - `Login`
-      - `Forgot password`
-      - `Contact Us`
-      - `Change password`
-      - `Share Wishlist Form`
-      - `Payflow Pro` （[&#x200B; セキュリティパッチ &#x200B;](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/troubleshooting/payments/paypal-payflow-pro-active-carding-activity.html) _ナレッジベース_&#x200B;の記事を参照）
-      - `Send to Friend Form` ![Magento Open Source](../assets/open-source.svg) （Magento Open Sourceのみ）
-      - `Add Gift Card Code` ![Adobe Commerce](../assets/adobe-logo.svg) （Adobe Commerceのみ）
-      - `Create company` ![Adobe Commerce B2B](../assets/b2b.svg) （Adobe Commerce B2Bでのみ利用可能）
+     - `Applying coupon code`
+     - `Checkout/Placing Order`
+     - `Create user`
+     - `Login`
+     - `Forgot password`
+     - `Contact Us`
+     - `Change password`
+     - `Share Wishlist Form`
+     - `Payflow Pro` （[&#x200B; セキュリティパッチ &#x200B;](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/troubleshooting/payments/paypal-payflow-pro-active-carding-activity.html) _ナレッジベース_&#x200B;の記事を参照）
+     - `Send to Friend Form` ![Magento Open Source](../assets/open-source.svg) （Magento Open Sourceのみ）
+     - `Add Gift Card Code` ![Adobe Commerce](../assets/adobe-logo.svg) （Adobe Commerceのみ）
+     - `Create company` ![Adobe Commerce B2B](../assets/b2b.svg) （Adobe Commerce B2Bでのみ利用可能）
 
    - **[!UICONTROL Displaying Mode]**&#x200B;を次のいずれかに設定します：
 
-      - `Always` – 選択したフォームにアクセスするには、常にCAPTCHAが必要です。
-      - `After number of attempts to login` — CAPTCHAが表示されるまでのログイン試行回数を入力します。 0 （ゼロ）の値は「Always」と似ています。 選択すると、失敗したログイン試行回数が表示されます。 このオプションは、パスワードを忘れたフォームには適用されません。このフォームを有効にすると、常にCAPTCHAが表示されます。
+     - `Always` – 選択したフォームにアクセスするには、常にCAPTCHAが必要です。
+     - `After number of attempts to login` — CAPTCHAが表示されるまでのログイン試行回数を入力します。 0 （ゼロ）の値は「Always」と似ています。 選択すると、失敗したログイン試行回数が表示されます。 このオプションは、パスワードを忘れたフォームには適用されません。このフォームを有効にすると、常にCAPTCHAが表示されます。
 
    - **[!UICONTROL Number of Unsuccessful Attempts to Login]**&#x200B;の場合、CAPTCHAが表示されるまでに顧客が正常にログインできない回数を入力します。 0に設定した場合（`0`）、CAPTCHAは常に使用されます。
 
