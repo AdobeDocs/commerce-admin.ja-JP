@@ -37,9 +37,9 @@ topic_v2:
     internal-label: Customer engagement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: ce37b0c2df1f0d1b410cf3487e650d839ce4f8b5
 workflow-type: tm+mt
-source-wordcount: '3608'
+source-wordcount: '3712'
 ht-degree: 0%
 ---
 
@@ -61,9 +61,9 @@ ht-degree: 0%
 
 1. ルールの[&#x200B; スコープ &#x200B;](../getting-started/websites-stores-views.md#scope-settings)を確立するには、次の操作を行います。
 
-   - プロモーションを利用できる&#x200B;**[!UICONTROL Websites]**&#x200B;を選択します。
+   - プロモーションを利用できる&#x200B;**[!UICONTROL Websites]**&#x200B;をSelectします。
 
-   - プロモーションが適用される&#x200B;**[!UICONTROL Customer Groups]**&#x200B;を選択します。
+   - プロモーションが適用される&#x200B;**[!UICONTROL Customer Groups]**&#x200B;をSelectします。
 
      登録済みの顧客のみがプロモーションを利用できるようにしたい場合は、**_は_**&#x200B;を選択せず、`NOT LOGGED IN` オプションを選択します。
 
@@ -90,6 +90,7 @@ ht-degree: 0%
 
    - ![Magento Open Source](../assets/open-source.svg) （Magento Open Sourceのみ） _カレンダー_ （![&#x200B; カレンダーアイコン &#x200B;](../assets/icon-calendar.png)）を使用して、プロモーションの日付範囲&#x200B;**[!UICONTROL From]**&#x200B;と&#x200B;**[!UICONTROL To]**&#x200B;を選択します。
    - ![Adobe Commerce](../assets/adobe-logo.svg) （Adobe Commerce as a Cloud Serviceのみ） _カレンダー_ （![&#x200B; カレンダーアイコン &#x200B;](../assets/icon-calendar.png)）を使用して、プロモーションの&#x200B;**[!UICONTROL From]**&#x200B;および&#x200B;**[!UICONTROL To]**&#x200B;の日時の範囲を選択します。
+   - ![Adobe Commerce](../assets/adobe-logo.svg) （Adobe Commerce as a Cloud Serviceのみ）各[&#x200B; カスタムクーポンコード &#x200B;](price-rules-cart-coupon.md#method-3-custom-coupon-codes)に独自の有効期限を設定するには、**[!UICONTROL Use individual coupon expiration dates]**&#x200B;を`Yes`に設定します。 このオプションは、**[!UICONTROL Coupon]**&#x200B;が`Specific Coupon`に設定され、**[!UICONTROL Use Auto Generation]**&#x200B;がオフになっている場合に使用できます。 各クーポンは、それぞれ独自の有効期限またはルールの&#x200B;**[!UICONTROL To]**&#x200B;日のいずれか早い方で機能しなくなります。
 
 1. 同時にアクティブになっている他の価格ルールのアクション設定に関連して、この価格ルールの&#x200B;**[!UICONTROL Priority]**&#x200B;を定義する数値を入力します。
 
@@ -161,7 +162,7 @@ ht-degree: 0%
 
 1. 条件の次の部分で、_more_ （**...**）をクリックします 入力フィールドを表示するリンクをクリックし、_Chooser_ （![&#x200B; リストアイコン &#x200B;](../assets/icon-list-chooser.png)）を開いて、カテゴリーツリーを表示します。
 
-1. 価格ルールの条件として使用するカテゴリのチェックボックスを選択し、![追加アイコン &#x200B;](../assets/icon-checkmark-green-circle.png) アイコンをクリックして、カテゴリの選択を受け入れます。
+1. 価格ルールの条件として使用するカテゴリのチェックボックスをSelectし、![追加アイコン &#x200B;](../assets/icon-checkmark-green-circle.png) アイコンをクリックして、カテゴリの選択を受け入れます。
 
    条件は、ストアの[&#x200B; ルートカテゴリ &#x200B;](../catalog/category-root.md)の子である任意のカテゴリに基づいて指定できます。
 
@@ -230,13 +231,13 @@ Real-Time CDP [&#x200B; オーディエンス &#x200B;](../customers/audience-ac
 
 1. **[!UICONTROL Conditions]**&#x200B;を展開し、「+」アイコンをクリックして、リストから「**[!UICONTROL Real-Time CDP Audience]**」を選択します。
 
-   ![Real-Time CDP オーディエンス条件を選択](./assets/rtcdp-conditions.png){width="300"}
+   ![Select Real-Time CDP オーディエンス条件](./assets/rtcdp-conditions.png){width="300"}
 
-1. _詳細_ （**...**）を選択します アイコンをクリックし、**[!UICONTROL Open Chooser]**&#x200B;をクリックして、利用可能なすべてのReal-Time CDP オーディエンスを表示します。
+1. _詳細_ （**...**）をSelect アイコンをクリックし、**[!UICONTROL Open Chooser]**&#x200B;をクリックして、利用可能なすべてのReal-Time CDP オーディエンスを表示します。
 
    ![Real-Time CDP オーディエンスの表示](./assets/rtcdp-conditions-chooser.png){width="600" zoomable="yes"}
 
-1. 買い物かごの価格ルールに使用するReal-Time CDP オーディエンスを選択します。
+1. Select：買い物かごの価格ルールに使用するReal-Time CDP オーディエンス。
 
    | オプション | 説明 |
    |------|-----------|
@@ -267,7 +268,7 @@ Real-Time CDP [&#x200B; オーディエンス &#x200B;](../customers/audience-ac
    | `Fixed amount discount` | カート内の対象となる各商品の元の価格から固定額を引いて、商品を割引します。 例：[!UICONTROL Discount Amount]に`10`と入力すると、元の価格より$10少ない価格で更新されます。 |
    | カート全体の固定金額割引 | カートの合計から固定額を差し引くことで、カート全体を割引します。 例：[!UICONTROL Discount Amount]に10と入力して、買い物かごの合計から$10を差し引きます。 デフォルトでは、割引はカートの小計にのみ適用されます。 小計と配送を個別に割引を適用するには、_[!UICONTROL Apply to Shipping Amount]_&#x200B;オプションを使用します。 |
    | `Buy X get Y free` | 顧客が同じ製品/バリエーション **の数量Y**&#x200B;を無料で受け取るために購入する必要がある数量Xを定義します。 （[!UICONTROL Discount Amount]はYです） ディスカウントを適用するには、同じ商品のX+Yの合計数量がカートに存在するか、カートに追加されている必要があります。 |
-   | `Free Gift` | ルール条件が満たされると、無料のギフト商品をカートに追加します。 無料の商品とカートに追加する数量を選択します。 <br/><br/>**注：** ![Adobe Commerce](../assets/adobe-logo.svg)これは、Adobe Commerceでのみ使用できる排他的な機能であり、Magento Open Sourceでは使用できません。 （[詳細情報](https://experienceleague.adobe.com/ja/docs/commerce-admin/user-guides/home#product-editions)） <br/><br/>この機能はLuma ストアフロントではサポートされていません。 [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/)からアクセスでき、Edge Delivery Services（EDS）ストアフロントで利用できます。 |
+   | `Free Gift` | ルール条件が満たされると、無料のギフト商品をカートに追加します。 Selectは、無料の商品とカートに入れる量を表示します。 <br/><br/>**注：** ![Adobe Commerce](../assets/adobe-logo.svg)これは、Adobe Commerceでのみ使用できる排他的な機能であり、Magento Open Sourceでは使用できません。 （[詳細情報](https://experienceleague.adobe.com/ja/docs/commerce-admin/user-guides/home#product-editions)） <br/><br/>この機能はLuma ストアフロントではサポートされていません。 [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/)からアクセスでき、Edge Delivery Services（EDS）ストアフロントで利用できます。 |
 
    {style="table-layout:auto"}
 
@@ -347,7 +348,7 @@ Real-Time CDP [&#x200B; オーディエンス &#x200B;](../customers/audience-ac
 
 1. [検索フィルター](../getting-started/admin-workspace.md)を使用して、ルールに関連付けるブロックを見つけます。
 
-1. 最初の列のチェックボックスを選択して、ブロックをルールに関連付けます。
+1. Select最初の列のチェックボックスを選択して、ブロックをルールに関連付けます。
 
    詳しくは、価格規則[&#128279;](../content-design/dynamic-blocks-price-rules.md)の動的ブロックを参照してください。
 
@@ -376,9 +377,10 @@ Real-Time CDP [&#x200B; オーディエンス &#x200B;](../customers/audience-ac
 | [!UICONTROL Active] | （必須）ルールがストアでアクティブかどうかを指定します。 オプション：`Yes` / `No` |
 | [!UICONTROL Websites] | （必須）ルールを使用できるWeb サイトを識別します。 |
 | [!UICONTROL Customer Groups] | （必須）ルールが適用される顧客グループを識別します。 |
-| [!UICONTROL Coupon] | （必須）クーポンがルールに関連付けられているかどうかを示します。 オプション：<br/>**[!UICONTROL No Coupon]**- ルールに関連付けられているクーポンはありません。<br/>**[!UICONTROL Specific Coupon]** – 特定のクーポンがルールに関連付けられています。<br/>**[!UICONTROL Coupon Code]**- プロンプトが表示されたら、お客様がプロモーションを利用するために入力する必要があるクーポンコードを入力します。<br/>**[!UICONTROL Use Auto Generation]** - チェックボックスを選択して、プロモーションで使用できる複数のクーポンコードを自動的に生成します。<br/>**[!UICONTROL Auto]**– 生成するクーポンコードの形式を定義する&#x200B;_[!UICONTROL Manage Coupon Codes]_&#x200B;セクションを表示します。 |
+| [!UICONTROL Coupon] | （必須）クーポンがルールに関連付けられているかどうかを示します。 オプション：<br/>**[!UICONTROL No Coupon]**- ルールに関連付けられているクーポンはありません。<br/>**[!UICONTROL Specific Coupon]** – 特定のクーポンがルールに関連付けられています。<br/>**[!UICONTROL Coupon Code]**- プロンプトが表示されたら、お客様がプロモーションを利用するために入力する必要があるクーポンコードを入力します。<br/>**[!UICONTROL Use Auto Generation]** - プロモーションで使用できる複数のクーポンコードを自動的に生成するチェックボックスをSelectします。<br/>**[!UICONTROL Auto]**– 生成するクーポンコードの形式を定義する&#x200B;_[!UICONTROL Manage Coupon Codes]_&#x200B;セクションを表示します。 |
 | [!UICONTROL Uses per Coupon] | クーポンコードを使用できる回数を決定します。 制限がない場合は、フィールドを空白のままにします。 |
 | [!UICONTROL Uses per Customer] | 選択した顧客グループに属する同じ登録顧客がカート価格ルールを使用できる回数を指定します。 ログインしていない顧客グループのメンバーであるゲストショッパー、またはアカウントにログインせずに買い物をする顧客には適用されません。 制限がないので、空白のままにします。 |
+| [!UICONTROL Use individual coupon expiration dates] | （Adobe Commerce as a Cloud Serviceのみ） **[!UICONTROL Coupon]**&#x200B;が`Specific Coupon`に設定され、**[!UICONTROL Use Auto Generation]**&#x200B;がオフになっている場合に使用できます。 `Yes`に設定すると、各カスタムクーポンコードは、独自の有効期限またはルールの&#x200B;**[!UICONTROL To]**&#x200B;日のいずれか早い方で機能しなくなります。 `No`に設定すると（デフォルト）、クーポンの有効期限は保存されますが、適用されません。 [&#x200B; カスタムクーポンコード &#x200B;](price-rules-cart-coupon.md#method-3-custom-coupon-codes)を参照してください。 |
 | [!UICONTROL Priority] | このルールの他のルールに対する優先度を示す数値。 最上位から最下位までの優先度は`0,1,2,3...`です |
 | [!UICONTROL Public in RSS Feed] | プロモーションがストアのパブリック RSS フィードに含まれているかどうかを判断します。 オプション：`Yes` / `No` |
 | [!UICONTROL From] | ![Magento Open Source](../assets/open-source.svg) （Magento Open Sourceのみ） クーポンを使用できる最初の日付。<br><br>![Adobe Commerce](../assets/adobe-logo.svg) （[!DNL Adobe Commerce as a Cloud Service]のみ）クーポンを使用できる日時。 |
@@ -419,7 +421,7 @@ Real-Time CDP [&#x200B; オーディエンス &#x200B;](../customers/audience-ac
 
 | フィールド | 説明 |
 |--- |--- |
-| [!UICONTROL Apply] | 購入に適用される計算のタイプを指定します。 オプション：<br/>**[!UICONTROL Percent of product price discount]**– 元の価格から割合を引いてアイテムを割引します。 例：_[!UICONTROL Discount Amount]_&#x200B;に`10`と入力すると、元の価格より10%少ない価格で更新されます。<br/>**[!UICONTROL Fixed amount discount]**- カート内の対象となる各商品の元の価格から固定額を引いて商品を割引します。 例：_[!UICONTROL Discount Amount]_&#x200B;に`10`と入力すると、元の価格より$10少ない価格で更新されます。<br/>**[!UICONTROL Fixed amount discount for whole cart]**- カートの小計から固定額を引いて、カート全体を割引します。 例：_[!UICONTROL Discount Amount]_&#x200B;に`10`と入力して、買い物かごの小計から$10を差し引きます。 デフォルトでは、割引はカートの小計にのみ適用されます。 小計と配送を別々に適用するには、_配送金額に適用&#x200B;_を参照してください。<br/>**[!UICONTROL Buy X Get Y Free (discount amount is Y)]**– お客様が無料で数量を受け取るために購入する必要がある数量を定義します。 （The&#x200B;_[!UICONTROL Discount Amount]_ is Y.） <br/>**[!UICONTROL Free Gift]**- ルール条件が満たされると、無料のギフト商品をカートに追加します。 無料の商品とカートに追加する数量を選択します。 ![Adobe Commerce](../assets/adobe-logo.svg) （Adobe Commerceのみ）。 この機能は、Luma ストアフロントではサポートされていません。 [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/)からアクセスでき、Edge Delivery Services（EDS）ストアフロントで利用できます。 |
+| [!UICONTROL Apply] | 購入に適用される計算のタイプを指定します。 オプション：<br/>**[!UICONTROL Percent of product price discount]**– 元の価格から割合を引いてアイテムを割引します。 例：_[!UICONTROL Discount Amount]_&#x200B;に`10`と入力すると、元の価格より10%少ない価格で更新されます。<br/>**[!UICONTROL Fixed amount discount]**- カート内の対象となる各商品の元の価格から固定額を引いて商品を割引します。 例：_[!UICONTROL Discount Amount]_&#x200B;に`10`と入力すると、元の価格より$10少ない価格で更新されます。<br/>**[!UICONTROL Fixed amount discount for whole cart]**- カートの小計から固定額を引いて、カート全体を割引します。 例：_[!UICONTROL Discount Amount]_&#x200B;に`10`と入力して、買い物かごの小計から$10を差し引きます。 デフォルトでは、割引はカートの小計にのみ適用されます。 小計と配送を別々に適用するには、_配送金額に適用&#x200B;_を参照してください。<br/>**[!UICONTROL Buy X Get Y Free (discount amount is Y)]**– お客様が無料で数量を受け取るために購入する必要がある数量を定義します。 （The&#x200B;_[!UICONTROL Discount Amount]_ is Y.） <br/>**[!UICONTROL Free Gift]**- ルール条件が満たされると、無料のギフト商品をカートに追加します。 Selectは、無料の商品とカートに入れる量を表示します。 ![Adobe Commerce](../assets/adobe-logo.svg) （Adobe Commerceのみ）。 この機能は、Luma ストアフロントではサポートされていません。 [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/)からアクセスでき、Edge Delivery Services（EDS）ストアフロントで利用できます。 |
 | [!UICONTROL Discount Amount] | （必須）提供される割引の金額。 |
 | [!UICONTROL Maximum Qty Discount is Applied To] | 同じ購入時に割引を適用できる商品の最大数を設定します。 |
 | [!UICONTROL Discount Qty Step (Buy X)] | `Buy X Get Y Free` プロモーションで`X`が表す製品数を設定します。 また、`Fixed amount discount`および`Percent of product price discount`件のプロモーションを適用するために、カートに追加する必要のある商品数を一括で定義します。 |

@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Customer engagement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: fe1b5eaa3b540d86c6657616eaa7d16accb9116e
 workflow-type: tm+mt
-source-wordcount: '2339'
+source-wordcount: '2736'
 ht-degree: 0%
 ---
 # クーポンコード
@@ -154,7 +154,7 @@ Commerceでは、デフォルトで、クーポンコードを作成するため
 
      **オプション 2:**&#x200B;既存の更新プログラムに割り当てる：
 
-     - **[!UICONTROL Assign to Another Update]**&#x200B;を選択します。
+     - Select **[!UICONTROL Assign to Another Update]**。
 
      - リストで更新プログラムを見つけて、**[!UICONTROL Select]**&#x200B;をクリックします。
 
@@ -213,7 +213,7 @@ Commerceでは、デフォルトで、クーポンコードを作成するため
 
 ファイル形式を選択して&#x200B;**[!UICONTROL Export]**&#x200B;をクリックすると、クーポンコードをCSVまたはExcel XML ファイルに書き出すことができます。
 
-クーポンコードを削除するには、リストから1つ以上のコードを選択します。 **[!UICONTROL Actions]** セレクターから`Delete`を選択し、**[!UICONTROL Submit]**&#x200B;をクリックします。
+クーポンコードを削除するには、リストから1つ以上のコードを選択します。 **[!UICONTROL Actions]** セレクターからSelect `Delete`を選択し、**[!UICONTROL Submit]**&#x200B;をクリックします。
 
 ### 方法3：カスタムクーポンコード
 
@@ -223,11 +223,17 @@ Commerceでは、デフォルトで、クーポンコードを作成するため
 
 1. _管理者_ サイドバーで、**[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;に移動し、カスタムクーポンコードを追加するルールを選択します。
 
-1. **[!UICONTROL Manage Coupon Codes]** セクションを展開し、**[!UICONTROL Add Coupon Code]**&#x200B;をクリックします。
+1. **[!UICONTROL Manage Coupon Codes]** セクションを展開し、**[!UICONTROL Add Custom Coupon]**&#x200B;をクリックします。
+
+   グリッドには、各クーポンの有効期限をストアのタイムゾーンに表示する&#x200B;**[!UICONTROL Expiration]**&#x200B;列が含まれています。 この列でグリッドをフィルタリングして並べ替えることができます。
 
    ![&#x200B; カスタムクーポンコード &#x200B;](./assets/custom-coupon-codes.png){width="600" zoomable="yes"}
 
-1. **[!UICONTROL Add Custom Coupon]** ダイアログで、カート価格ルールに使用するクーポンコードを入力し、**[!UICONTROL Save]**&#x200B;をクリックします。
+1. **[!UICONTROL Add Custom Coupon]** ダイアログで、カート価格ルールに使用するクーポンコードを入力します。
+
+1. （オプション）ルールで&#x200B;**[!UICONTROL Use individual coupon expiration dates]**&#x200B;が有効になっている場合は、_カレンダー_ （![&#x200B; カレンダーアイコン &#x200B;](../assets/icon-calendar.png)）を使用して、クーポンの&#x200B;**[!UICONTROL Expiration Date]**&#x200B;を選択します。 日付と時刻は店舗のタイムゾーンです。 独自の有効期限のないクーポンの場合、フィールドを空のままにします。
+
+1. **[!UICONTROL Save]**&#x200B;をクリックします。
 
    ![&#x200B; クーポンコードを追加](./assets/add-custom-coupon.png){width="600" zoomable="yes"}
 
@@ -235,7 +241,7 @@ Commerceでは、デフォルトで、クーポンコードを作成するため
 
 カスタムクーポンコードを削除するには、グリッドで削除するコードを選択し、**[!UICONTROL Actions]** セレクターから&#x200B;**[!UICONTROL Delete]**&#x200B;を選択します。
 
-カスタムクーポンコードを編集したり、使用状況の詳細を確認したりするには、**[!UICONTROL Actions]**&#x200B;列の&#x200B;**[!UICONTROL Edit]**&#x200B;をクリックします。
+カスタムクーポンコードを編集したり、有効期限を変更したり、使用状況の詳細を確認したりするには、**[!UICONTROL Actions]**&#x200B;列の&#x200B;**[!UICONTROL Edit]**&#x200B;をクリックします。
 
 <InlineAlert variant="info" slots="text"/>
 
@@ -243,9 +249,26 @@ Commerceでは、デフォルトで、クーポンコードを作成するため
 
 ![&#x200B; クーポンコードを編集](./assets/edit-coupon-code.png){width="600" zoomable="yes"}
 
+クーポンコードをエクスポートすると、ファイルには`Expiration (UTC)`列が含まれ、各クーポンの有効期限はUTCになります。
+
+#### クーポン有効期限
+
+デフォルトでは、カート価格ルールのすべてのクーポンコードは、ルールの&#x200B;**[!UICONTROL To]**&#x200B;日に有効期限が切れます。 個別のカスタムクーポンコードを異なる時間で終了する（例えば、ソーシャルメディアのコードよりも早く終了するメールキャンペーンのコードなど）には、[&#x200B; ルール設定](price-rules-cart-create.md#step-1-add-a-rule)で&#x200B;**[!UICONTROL Use individual coupon expiration dates]**&#x200B;をオンにします。 このオプションは、**[!UICONTROL Coupon]**&#x200B;が`Specific Coupon`に設定され、**[!UICONTROL Use Auto Generation]**&#x200B;がオフになっているルールで使用できます。
+
+![個別のクーポンの有効期限を使用](./assets/price-rule-cart-coupon-settings-ee.png){width="600" zoomable="yes"}
+
+オプションがオンになっている場合：
+
+- 各カスタムクーポンコードは、独自の有効期限またはルールの&#x200B;**[!UICONTROL To]**&#x200B;日のいずれか早い方で機能しなくなります。 ルールの&#x200B;**[!UICONTROL To]**&#x200B;日より後の有効期限は無効です。
+- 有効期限のないクーポンコードは、ルールの&#x200B;**[!UICONTROL From]**&#x200B;日と&#x200B;**[!UICONTROL To]**&#x200B;日に続きます。
+- 過去の有効期限は保存できません。
+- ルールのメインクーポンコードには、独自の有効期限がありません。
+
+このオプションを無効にすると、クーポンの有効期限は保存されますが、適用されません。また、すべてのクーポンコードはルールの日付に従います。
+
 #### カスタムクーポンコードの一括インポート
 
-あらかじめ定義されたクーポンコードのリストがある場合は、各コードを個別に追加するのではなく、CSV ファイルからカート価格ルールに添付することができます。 CSV ファイルは、クーポンコードを含む1つの列で構成する必要があります。
+あらかじめ定義されたクーポンコードのリストがある場合は、各コードを個別に追加するのではなく、CSV ファイルからカート価格ルールに添付することができます。 CSV ファイルは、クーポンコードを含む1つの列で構成するか、各コードの有効期限をオプションで含めることができます。
 
 1. _管理者_ サイドバーで、**[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;に移動し、カスタムクーポンコードを読み込むルールを選択します。
 
@@ -267,6 +290,30 @@ Commerceでは、デフォルトで、クーポンコードを作成するため
    | 重複したコード | 同じファイル内では許可されていません |
 
    {style="table-layout:auto"}
+
+   有効期限を設定するには、`code`列と`expiration_date`列のヘッダー行を追加します。 複数の列を持つファイルには、ヘッダー行を含める必要があります。 他の列は無視されます。
+
+   | 列 | 説明 |
+   |--------|-------------|
+   | `code` | 必須。 クーポンコード。 |
+   | `expiration_date` | オプション。 有効期限（UTC）（`YYYY-MM-DD`または`YYYY-MM-DD HH:MM:SS`形式）。 時間のない日付は、その日（`23:59:59` UTC）の終わりに有効期限が切れます。 独自の有効期限のないクーポンの値は空のままにします。 |
+
+   {style="table-layout:auto"}
+
+   例：
+
+   ```csv
+   code,expiration_date
+   NEWSLETTER10,2027-04-15
+   INFLUENCER10,2027-04-30 18:00:00
+   VIP10,
+   ```
+
+   >[!NOTE]
+   >
+   >有効期限は、**[!UICONTROL Use individual coupon expiration dates]**&#x200B;がルールに対して有効になっている場合にのみ適用されます。 このオプションを無効にすると、日付は読み込まれますが適用されません。読み込み結果には通知が表示されます。
+   >
+   >過去の日付を持つ行は読み込まれず、無効と報告されます。 日付形式が無効な行も読み込まれません。 既に存在するコードはスキップされ、有効期限は更新されません。
 
    ファイルを選択すると、読み込む準備ができているコードの数と、ファイルの最初のコードのサンプルを示す&#x200B;**[!UICONTROL Preview]**&#x200B;がダイアログに表示されます。
 
