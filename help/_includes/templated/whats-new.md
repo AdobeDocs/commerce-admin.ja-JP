@@ -1,8 +1,8 @@
 ---
-source-git-commit: 3aa1c6eda52491d94103f4e09e341b9c2e0804c3
+source-git-commit: aca1cdcd0ae29b9b6679e2afe8207af6c9200f7d
 workflow-type: tm+mt
-source-wordcount: '766'
-ht-degree: 0%
+source-wordcount: '728'
+ht-degree: 1%
 ---
 # 新しいテンプレート
 
@@ -12,6 +12,8 @@ ht-degree: 0%
 
 | 説明 | タイプ | 日付/ソース |
 | --- | --- | --- |
+| [AI製品発見拡張機能](https://experienceleague.adobe.com/ja/docs/commerce-admin/ai-product-discovery/release-notes)をバージョン 2.1.4に更新しています。 | リリースノート | [2026年12月8日](https://github.com/AdobeDocs/commerce-admin.en/commit/4d733d4aed773593fd823f64581c5a8ae272d38b) |
+| Adobe Commerce as a Cloud Serviceのカート価格ルールに、カスタムクーポンコードの有効期限[個](https://experienceleague.adobe.com/ja/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#coupon-expiration-dates)を追加しました。 | メジャーアップデート | [2026年12月8日](https://github.com/AdobeDocs/commerce-admin.en/commit/740a9a5ae47f7498b760d4b0975b7a16b39e573e) |
 | コンポーザブルカタログデータモデル（CCDM）Commerce管理ガイド _を使用した_ マーチャンダイジングサービスの検索抑制ルールに関するドキュメントを追加しました。<br/>- サポートされているクエリ条件や他のマーチャンダイジング機能とのインタラクション方法など、[検索抑制ルール &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce-admin/merchandising-with-ccdm/merchandising/rules/overview)をマーチャンダイジングルールの概要に追加しました。<br/>-[&#x200B; マーチャンダイジングルールを作成、スケジュール、編集、有効、無効にする手順を追加しました。](https://experienceleague.adobe.com/ja/docs/commerce-admin/merchandising-with-ccdm/merchandising/rules/add)-<br/>- [&#x200B; マーチャンダイジングルールの検索抑制ユースケースベストプラクティスとのベストプラクティスベストプラクティスを](https://experienceleague.adobe.com/ja/docs/commerce-admin/merchandising-with-ccdm/merchandising/rules/best-practice)に追加しました。 | テクニカル | [2026年11月20日](https://github.com/AdobeDocs/commerce-admin.en/commit/91364e6ae9a7b01bba983483f493a53648cf7f45) |
 | Adobe Commerce as a Cloud Serviceの製品レビュー設定情報を追加するため、[製品レビュー](https://experienceleague.adobe.com/ja/docs/commerce-admin/marketing/merchandising/product-reviews/product-reviews)を更新しました。 | メジャーアップデート | [2026年11月20日](https://github.com/AdobeDocs/commerce-admin.en/commit/4f318e6901379b7afec8c1cca8f98a5f90e20e9d) |
 | Adobe Commerce as a Cloud Serviceのコンポーザブルカタログデータモデル（CCDM）を使用したマーチャンダイジングサービスに関するドキュメントを追加しました：<br/>- [&#x200B; マーチャンダイジングサービスの概要](https://experienceleague.adobe.com/ja/docs/commerce-admin/merchandising-with-ccdm/overview)および[&#x200B; マーチャンダイジングサービスのタスクを役割](https://experienceleague.adobe.com/ja/docs/commerce-admin/merchandising-with-ccdm/get-started-merchandising-ccdm)の参照で追加しました。<br/>- [&#x200B; カタログビュー](https://experienceleague.adobe.com/ja/docs/commerce-admin/merchandising-with-ccdm/setup/catalog-view)および[価格表](https://experienceleague.adobe.com/ja/docs/commerce-admin/merchandising-with-ccdm/setup/pricebooks)のトピックを追加しました。<br/>- CCDM ユーザーをマーチャンダイジングサービスに誘導するメモを追加しました。 | メジャーアップデート、新しいトピック | [2026年11月11日](https://github.com/AdobeDocs/commerce-admin.en/commit/f31ba4b981fb70f10cb0e1438dbd445550e6253b) |
@@ -21,4 +23,3 @@ ht-degree: 0%
 | Adobe Commerce as a Cloud Serviceのお客様向けの新しいCommerce管理インターフェイスである[Adobe Unified Experience](https://experienceleague.adobe.com/ja/docs/commerce-admin/start/admin/admin-unified-experience)のCommerce管理者に関するドキュメントを追加しました。 このドキュメントでは、更新されたCommerce管理者ナビゲーションメニューと、Adobe Unified Experience インターフェイスを使用し、組織、製品、インスタンスを切り替え、共有ナビゲーション、ヘルプ、通知、アカウント制御を使用する方法について説明します。 | 新しいトピック | [2026年10月26日](https://github.com/AdobeDocs/commerce-admin.en/commit/2e3b71207ddf49a1b80661f4174a8e892a361e61) |
 | Adobe Commerce B2B 1.5.4-alpha1の修正済み問題の詳細を[B2B リリースノート &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce-admin/b2b/release-notes)に追加し、利用可能なGitHub リファレンスを含むコンポーネントでグループ化しました。 | リリースノート | [2026年10月13日](https://github.com/AdobeDocs/commerce-admin.en/commit/1e12f5ec4271d0f11872bfca56e73efa843aba82) |
 | Adobe IMSによるカタログ強化へのログインに関するガイダンスを含む[&#x200B; カタログ強化](https://experienceleague.adobe.com/ja/docs/commerce-admin/catalog/products/catalog-enrichment)を更新し、Commerce IMS組織とAdobe Brand Visibilityの使用権限を保持する組織の違いを明確にし、スクリーンショットを更新しました。 | メジャーアップデート | [2026年10月13日](https://github.com/AdobeDocs/commerce-admin.en/commit/071b39214ebbd52a656e2f9278dc6696455cb856) |
-| 10月のAdobe Commerce as a Cloud Service リリースのAdobe Commerce管理者ドキュメントを更新しました：<br/>- Adobe Commerce as a Cloud Serviceの[構成参照](https://experienceleague.adobe.com/ja/docs/commerce-admin/config/general/bulk-api)に設定不可の「一括あたりの最大エンティティ数」フィールドを追加しました。<br/> – 事前署名済みファイルのアップロードを保護するために、[`initiateUpload` GraphQLの変異](https://developer.adobe.com/commerce/webapi/graphql/schema/uploads/mutations/initiate-upload)に対してGoogle reCAPTCHA検証を要求できるようになりました。<br/>-[&#x200B; カタログ価格ルール &#x200B;](https://experienceleague.adobe.com/ja/docs/commerce-admin/marketing/promotions/catalog-rules/price-rules-catalog)の開始日または終了日をCommerce設定できるようになりました。 | メジャーアップデート | [2026年10月8日](https://github.com/AdobeDocs/commerce-admin.en/commit/377fcad60d7772ec0da69d8ee1c0c1875a567e9b) |
