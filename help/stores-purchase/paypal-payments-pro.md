@@ -453,7 +453,7 @@ _[!UICONTROL Frontend Experience Settings]_&#x200B;を使用して、サイト�
 
    ![&#x200B; フロントエンドエクスペリエンス設定](../configuration-reference/sales/assets/payment-methods-paypal-payments-advanced-frontend-experience-settings1.png){width="600" zoomable="yes"}
 
-1. ストアのPayPal ブロックに表示する&#x200B;**[!UICONTROL PayPal Product Logo]**&#x200B;を選択します。
+1. ストアのPayPal ブロックに表示する&#x200B;**[!UICONTROL PayPal Product Logo]**&#x200B;をSelectします。
 
    PayPalのロゴには4つのスタイルと2つのサイズがあります。
 
